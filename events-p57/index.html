@@ -1,0 +1,374 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / Events / </title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="events">Events</a></div>
+<div class="sectionheading">Events</div>
+
+<div id="story">
+<div class="eventbigdate">
+21 August 2015</div>
+<div class="story_title">Results Re-Think </div>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;">@ HAAYA Friday Youth Club</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;">Hounslow Youth Centre </span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;">Kingsley Road TW3 1NX</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;">Time: 7-9PM</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;"><br /></span></strong></p>
+<p class="MsoNormal" style="margin: 0cm 0cm 0.0001pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 13.5pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-font-kerning: 18.0pt; mso-ansi-language: EN; mso-fareast-language: EN-GB; mso-bidi-font-weight: bold;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><strong><span style="font-size: 13.5pt;" lang="EN">GCSEs - Results Day Guidance</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 13.5pt;" lang="EN">&nbsp;</span></strong><strong style="line-height: 18pt;"><span style="font-size: 9.0pt;" lang="EN">Are you unhappy with your GCSE results? Collecting your GCSE results is a nerve-wracking time. You'll probably find yourself surrounded by grinning mates who have aced their exams - but there's always likely to be a few people frowning over some less-than-ideal results.</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">If you find you're among them, you should find the following advice helpful as you plan your next move. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Have a read and then head into the </span><a title="/forumdisplay.php" href="./forumdisplay.php"><strong><span style="font-size: 9.0pt;" lang="EN">GCSEs forum</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> with any more specific questions. Good luck! </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><a name="I_haven.27t_passed_maths.2FEnglish_langu"></a><strong><span style="font-size: 12.0pt;" lang="EN">I haven't passed maths/English language!</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">The first thing to do if you find you haven't passed maths or English language is to speak immediately to the head of the sixth form or college that you wish to attend. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">It is often the case that colleges offer classes to prepare you to retake these GCSEs, so it would be best to check that this is available for you. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">If classes are not available, it may be worth checking with other local colleges to see if they offer additional classes. For further information on retaking maths or English language, please refer to the </span><a href="./wiki/GCSEs_-_Results_Day_Guidance#GCSE_Retakes_and_Remarks/index.html"><strong><span style="font-size: 9.0pt;" lang="EN">Retakes and Remarks section</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> below. </span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">I don't have the grades I need for my college course!</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Again, the best course of action is to speak to the head of the sixth form or college you have applied to. Many colleges give you an offer where you'll need certain grades to be able to enrol. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">In some cases the entry requirements may be 'informal', and so you may be let onto the course regardless. However, please note that <strong>this does not always apply</strong>. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">If you have missed your college requirements, there are a number of different paths you can take. You may retake one or more subjects to help boost your overall grade, or if you think there was an error with the marking of your paper you may apply for a remark. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">If you think either of these apply to you, take a look at the </span><a href="./wiki/GCSEs_-_Results_Day_Guidance#GCSE_Retakes_and_Remarks/index.html"><strong><span style="font-size: 9.0pt;" lang="EN">Retakes and Remarks section</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> below, although it is important to discuss your options with your subject teachers. </span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">I don't think further education is for me...</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Not sure you fancy going into further education? If you decide to take an alternative route, there are a number of different options for you to explore. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">You might plump for a vocational course (such as construction, childcare or engineering) rather than completing A-levels. Alternatively, you may want to go straight into the world of work and would rather get an apprenticeship or seek employment. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">You can get some great advice on </span><a title="/forumdisplay.php" href="./forumdisplay.php"><strong><span style="font-size: 9.0pt;" lang="EN">Apprenticeships</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> and </span><a title="/forumdisplay.php" href="./forumdisplay.php"><strong><span style="font-size: 9.0pt;" lang="EN">Careers and Employment</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> in the forums. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">If you find some of your results are lower than you were expecting on GCSE results day, you might want to either get your paper remarked or retake exams. </span></p>
+<p class="MsoNormal" style="margin-bottom: 6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">What are retakes and remarks?</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Retaking exams or getting your paper remarked are two methods to potentially improve a GCSE grade you're not happy with. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">In the past, it used to be that you could retake only one modular exam. However, this will no longer be the case from now on due to the new 100% terminal rule. The new terminal rule states that to get a certificate in a subject, you must take all the exams in one sitting. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">This means that, if you retake, you have to retake <em>all</em> units in the next exam season in order to be awarded a new certificate in that subject. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">The only exception to this is controlled assessments, where you can forward your controlled assessment mark from one exam season to the next. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">GCSE exam retakes usually take place in the next available exam season. For most subjects, this will be next summer. For English and Maths, you will have an opportunity to retake in November. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">A common question asked by many users is: which retake mark will count? Due to the new terminal rule, you will receive more than one certificate and so will be perfectly entitled to say that you achieved whatever your highest grade was in the subject. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">However, you will have to declare all marks to universities via UCAS as you will need to declare all certificates. If you choose to retake a controlled assessment, however, it will always be the retake mark that will count for the controlled assessment, even if it is lower than the original. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Remarks are available for a short period of time after you have received your GCSE results - please note however that once you have received a grade from a remark, <strong>it is final</strong>. Your original grade will not count, even if it is higher than that of the remark. </span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">Does it matter which one I pick?</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Whether or not you apply for a remark or to be entered for retake should depend on a number of different factors. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">It is important to remember that subjects such as English and history are marked subjectively, where examiners award marks at their own discretion (as opposed to something like maths, where there is usually a strict mark scheme and therefore little room for confusion). </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">This means that there may possibly be a big difference between what one examiner considers A-grade material and what another does. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">Because of this, it is often more advisable (though not out of the question) to apply for a remark if you have received a lower grade than you were expecting in an essay-based subject rather than if you had taken a non-essay based subject. </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">However, due to the subjective nature of these papers it is possible that your marks may be lowered rather than increased. Perhaps as a result of this, retakes are the popular option for many students. </span></p>
+<p class="MsoNormal" style="margin-bottom: 6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">So which one should I choose?</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">It is hard to say which course of action is best if you aren't happy with your results. Your first port of call should be your subject teacher, who will be able to give you the best advice possible. However, here are a few possible scenarios below along with the suggested actions: </span></p>
+<p class="MsoNormal" style="margin-bottom: 1.2pt; margin-left: 18pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 9.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-ansi-language: EN; mso-fareast-language: EN-GB;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><strong><span style="font-size: 9.0pt;" lang="EN">I didn't perform as well as I could have done in my exams due to outside circumstances</span></strong><span style="font-size: 9.0pt;" lang="EN"> </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">A retake is likely to be the best option for you, providing you feel that studying for the exam would not have a negative impact upon any other studies. </span></p>
+<p class="MsoNormal" style="margin-bottom: 1.2pt; margin-left: 18pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 9.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-ansi-language: EN; mso-fareast-language: EN-GB;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><strong><span style="font-size: 9.0pt;" lang="EN">I found my original exam extremely difficult, and I didn't understand the content very well</span></strong><span style="font-size: 9.0pt;" lang="EN"> </span></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">In this case it is especially important to speak to your subject teacher. They may advise you to focus on your other exams rather than retaking or they may be able to offer you extra sessions to prepare you for a resit. </span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">Do I have to pay?</span></strong></p>
+<p class="MsoNormal" style="margin: 4.8pt 0cm 6pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">You usually have to pay a fee to either retake an exam or to have your paper remarked, although your centre may choose to pay these fees for you. The cost of retaking or remarking is dependent on the exam board in question, so you should speak to your examinations officer to make sure you have all of the information you need. You can find further information about fees direct from the exam boards at the following links: </span></p>
+<p class="MsoNormal" style="margin-bottom: 1.2pt; margin-left: 18pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 9.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-ansi-language: EN; mso-fareast-language: EN-GB;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><a title="/admin/library/AQA-ENTRY-FEES-2013-2014.PDF" href="./admin/library/AQA-ENTRY-FEES-2013-2014.PDF"><span style="font-size: 9.0pt;" lang="EN">AQA</span></a><span style="font-size: 9.0pt;" lang="EN"> </span></p>
+<p class="MsoNormal" style="margin-bottom: 1.2pt; margin-left: 18pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 9.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-ansi-language: EN; mso-fareast-language: EN-GB;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><a title="/Images/141297-fees-list-for-2013-14.pdf" href="./Images/141297-fees-list-for-2013-14.pdf"><span style="font-size: 9.0pt;" lang="EN">OCR</span></a><span style="font-size: 9.0pt;" lang="EN"> </span></p>
+<p class="MsoNormal" style="margin-bottom: 1.2pt; margin-left: 18pt; text-indent: -18pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><!--[if !supportLists]--><span style="font-size: 10.0pt; mso-bidi-font-size: 9.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; color: #444444; mso-ansi-language: EN; mso-fareast-language: EN-GB;" lang="EN">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><a title="/search/results.html" href="./search/results.html"><span style="font-size: 9.0pt;" lang="EN">WJEC</span></a><span style="font-size: 9.0pt;" lang="EN"> </span></p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3.6pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN">Where can I get further information?</span></strong></p>
+<p class="MsoNormal" style="margin-top: 4.8pt; line-height: 18pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 9.0pt;" lang="EN">The Joint Council for Qualifications (JCQ) has published its guide to post-results services valid for the June 2014, November 2014 and January 2015 exam seasons. It contains comprehensive information on the possible actions that can be taken once you have received your results and can be found on the </span><a title="/exams-office/post-results-services/index.html" href="./exams-office/post-results-services/index.html"><strong><span style="font-size: 9.0pt;" lang="EN">JCQ post-results services</span></strong></a><span style="font-size: 9.0pt;" lang="EN"> page. </span></p>
+<p>&nbsp;</p>
+<p class="MsoNormal"><strong><span style="font-size: 18.0pt; line-height: 107%;">&nbsp;</span></strong></p>
+
+
+<table  cellspacing="0" cellpadding="0" class="EventTable">
+  <tr>
+    <td class="EventTableCol1"  valign="top" >Date:</td>
+    <td  valign="top" >21 August 2015</td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Venue:</td>
+    <td valign="top" >Hounslow Youth Centre
+Kingsley Road TW3 1NX</td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Time:</td>
+    <td valign="top" >7pm to 9pm</td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Contact:</td>
+    <td></td>
+  </tr>
+
+
+</table>
+
+
+<div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1439242851.jpg" alt="Results Re-Think " /></div>
+<div class="story_brief">@ HAAYA Friday Youth Club
+
+Hounslow Youth Centre
+
+Kingsley Road TW3 1NX
+
+Time: 7-9PM
+
+·       GCSEs - Results Day Guidance</div>
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

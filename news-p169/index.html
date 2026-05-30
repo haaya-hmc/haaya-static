@@ -1,0 +1,293 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / News / Young People and the Abuse of Drugs in the Community</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 2
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="660" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="660">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+<div id="smallnavholder">
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+</div>
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html"><img src="images/youtube.png" alt="youtube" width="110" height="61" /></a></div>
+<div class="facebook"><a href="./people/Haaya-YouthClub/100001219582084/index.html"><img src="images/facebook.png" alt="facebook" width="67" height="61"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div id="mast">
+<div id="logo"><img src="images/templogo.png" alt="logo" /></div>
+
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="news">News</a></div>
+<div class="sectionheading">News</div>
+
+<div id="story">
+<div class="story_title">Young People and the Abuse of Drugs in the Community</div><div class="story_date">11 April 2013</div>
+<h1>The availability and use of illegal drugs as well as drug related crime in Hounslow has quite markedly increased in the course of the last decade.</h1>
+<p>This general trend of increase has been equally mirrored amongst the young members of society. Figures indicating the availability of drugs are no less disquieting, and in fact an official government report emphatically declared that: &lsquo;Illegal drugs are easily available in Britain, despite the large amounts of public money pumped into attempts to stem the supply of illegal drugs.&rsquo;<br /><br />In accordance with HAAYA&rsquo;s aim to educate young people on health issues, particularly in relation to substance abuse, we conducted research to show the pattern of drug abuse in our community, a few years ago. The summary of findings were as follows:<br /><br />Virtually all of those young people interviewed had been offered or at least encouraged to use drugs.<br /><br /></p>
+<ol>
+<li>15% of them had been offered Crack and 13% of them had used it at some point.</li>
+<li>7% of the youth had tried Cocaine at some point, and 2/3rds of them had used it within the last year and one third within the last month.</li>
+<li>66% of them had been offered cannabis and 40% of them had used it at some point.</li>
+<li>9% of the youth had tried solvents at some point, especially the younger age group (13-17).</li>
+<li>9% thought it safe to use any kind of drugs.</li>
+<li>Over 70% of the youth knew someone using drugs.</li>
+<li>50% of them were very concerned about drugs being used in their area.</li>
+<li>85% wanted to see other steps being taken towards drugs prevention or treatment happening in their area and 83% of them wanted HAAYA to offer it.</li>
+<li>72% of them thought providing more education and training about drugs for parents and youths would be very effective.</li>
+<li>50% of them didn&rsquo;t know where they could turn for information, help and advice about drugs.</li>
+</ol>
+<p><br />Recent feedback suggests that things are still the same and some young people just don&rsquo;t get the message to say no to drugs, until its too late. HAAYA still offers many emotional and practical interventions. These include one to one advice, diversionary activities and guidance on a variety of issues. This service decisively aims to assist and inform young people, in particular groups who at risk and in need of vital care and support.<br /><br />In building on the previous findings, HAAYA aims to embark on a further research study, which will help provide a more detailed account of substance misuse in our communities.</p>
+<h4>If you are an organisation or individual who would like to participate or just share your experiences then call <strong>020 8569 6350</strong> or drop by at <strong>111 Kingsley Road</strong>.</h4>
+<p>&nbsp;</p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1365680697.jpg" alt="Young People and the Abuse of Drugs in the Community" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a><br />
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+<img src="images/logo_Hounslow_PCT.jpg" width="154" height="50" alt="Hownslow PCT" />
+<img src="images/logo_Hounslow.gif" width="180" height="50" alt="Hownslow" />
+<img src="images/logo_Bridge_House_Trust.gif" width="48" height="50" alt="Bridge House Trust" />
+<img src="images/logo_children.gif" width="52" height="50" alt="Children in Need" />
+<img src="images/logo_Investors_In_People.gif" width="75" height="50" alt="Investors in People" />
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

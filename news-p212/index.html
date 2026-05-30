@@ -1,0 +1,280 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / News / Would you like to get into the Health and Social Care industry?</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="news">News</a></div>
+<div class="sectionheading">News</div>
+
+<div id="story">
+<div class="story_title">Would you like to get into the Health and Social Care industry?</div><div class="story_date">09 April 2013</div>
+<p>Do you want to help others? Would you like an opportunity to get into to Health and Social Care industry? Gain 10 weeks experience of working with people who have disabilities &amp; the&nbsp;elderly. Learn new skills relevant within the Health and Social Care industry. Opportunity to progress to a free NVQ entry level. LIMITED PLACES. &nbsp;&nbsp;&nbsp;&nbsp;</p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1365517729.jpg" alt="Would you like to get into the Health and Social Care industry?" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

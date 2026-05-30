@@ -1,0 +1,424 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / Topics / How to Write an Essay</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="topics">Topics</a></div>
+<div class="sectionheading">Topics</div>
+
+<div id="story">
+<div class="story_title">How to Write an Essay</div><div class="story_date">29 December 2013</div>
+<p class="MsoNormal" style="margin: 0in 0in 10pt; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; mso-outline-level: 1;"><strong><em style="mso-bidi-font-style: normal;"><span style="text-decoration: underline;"><span style="line-height: 115%;">Before you start</span></span></em></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">Read the question:</span></strong><span style="line-height: 115%;"> </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Reread it and then read it again. What is it asking exactly? You may write a fabulous essay but if you don't answer the question you could get a mark of zero. Underline the key points that need to be addressed and make sure you cover all of them - not just the one that interests you most.</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">Research the topic:</span></strong><span style="line-height: 115%;"> </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Know what you're talking about before you get going. If you have plenty of times do both the core reading and some of</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">the more obscure. If not, at least read the core text. When writing notes, put down the title of the book, the author, publisher and page number. This may seem tedious but it saves you hours when it comes to writing your bibliography.</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">&nbsp;</span></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">Do a plan:</span></strong><span style="line-height: 115%;"> </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Whether you like sprawling 'spider diagrams' or simple lists, planning is essential to writing a good essay. Scribble down</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">everything you think is important and relevant to the question then formulate this into a plan. Work out your main points, the best people to quote, and how you are going to answer the question. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Presentation </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Use a word processor rather than pen and paper, not only will it look more professional, it's easier to make changes without having to rewrite the whole thing. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Remember to save the document regularly, both on disk and on your hard drive. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Make sure you type the title of the essay and your name at the top of the piece of paper in bold, unless your department has special rules about presentation. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Use a standard font such as Times New Roman or Arial, size 12. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Don't use colours for your text, black ink on white paper is best. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Double space your lines to allow room for the marker's comments. </span></p>
+<p class="MsoNormal" style="text-indent: -0.25in; margin: 0in 0in 0pt 42pt; mso-list: l1 level1 lfo2; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 10pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-size: 11.5pt;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Number your pages and include a word count if required. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">&nbsp;</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong style="mso-bidi-font-weight: normal;"><em style="mso-bidi-font-style: normal;"><span style="text-decoration: underline;"><span style="line-height: 115%;">The structure </span></span></em></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">&nbsp;</span></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">The introduction:</span></strong><span style="line-height: 115%;"> Your first paragraph should restate the question and say how you are going to answer it. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">The middle:</span></strong><span style="line-height: 115%;"> This is the main body of the essay. You need to discuss the main points of your answer clearly in a logical order, backing up your points with research and quotes. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong><span style="line-height: 115%;">The conclusion:</span></strong><span style="line-height: 115%;"> This is where you must draw together all your loose threads and state your answer more concisely. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Be original; try not to regurgitate lecture notes word for word. By all means cover the points, but use your own words, and back it up with material from your own reading. Equally, don't express your own opinion unless it has been asked for;</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">replace 'I think' with more generic, impersonal pronouns (e.g. 'Professor Smith suggests...' or 'some might say that...').</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">The same goes for copying chunks out of books, it is better to concisely quote books, especially as you are unlikely to fox your tutors. They will have marked hundreds of essays on your topic and know when you are ripping someone else off. It's better to make a point yourself and then back it up with a quote or to quote someone, and then expand the point yourself. Drafting </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">Once you have written your essay print it out and read it. You should be able to juggle paragraphs about, dispose of chunks of waffle and generally tidy it all up. You may find this easier if you go away and have a coffee, or leave it overnight before coming back to it with a fresh, more objective head on. Sometimes it helps to get a second opinion too - ask friends to read through</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">the essay and give you some constructive criticism. They don't need to know heaps about the subject, just comment on how it all reads and flows. Once you have a concise essay, make the changes to your document, spell check and proofread it for any grammatical and spelling errors that your PC didn't pick up. Check the main facts and dates and make any final changes to</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">your document. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">&nbsp;</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong style="mso-bidi-font-weight: normal;"><span style="line-height: 115%;">References </span></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">If you omit these or do them poorly you will often lose marks so it is important to treat this seriously. Your department should have some guidelines on how they prefer you to do these, so ask for a copy and refer to it. You could include footnotes at the bottom of each page referencing any quotes or studies you have mentioned, or you could include the references in the body of</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">the essay. </span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">&nbsp;</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong style="mso-bidi-font-weight: normal;"><span style="line-height: 115%;">Bibliography </span></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">This goes at the end of your essay under the title 'Bibliography'. It is basically a long list of all the books and research papers that you have referred to for your essay, be it for one quote or whole chapters. Make sure this includes all the books that you have referenced in your footnotes and those that you used for background reading. Again, your department probably has</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%;">guidelines on how they prefer this done, but it is usually alphabetical and looks similar to this:</span></p>
+<p class="MsoListParagraph" style="text-indent: -0.25in; margin: 0in 0in 0pt 0.5in; mso-list: l0 level1 lfo1; mso-add-space: auto; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 11.5pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Always underline the titles of books, whether in your essay, the footnotes or the bibliography.</span></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong style="mso-bidi-font-weight: normal;"><span style="line-height: 115%;">&nbsp;</span></strong></p>
+<p class="MsoNormal" style="margin: 0in 0in 0pt; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><strong style="mso-bidi-font-weight: normal;"><span style="line-height: 115%;">Submitting your work </span></strong></p>
+<p class="MsoListParagraph" style="text-indent: -0.25in; margin: 0in 0in 0pt 0.5in; mso-list: l0 level1 lfo1; mso-add-space: auto; tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;"><span style="line-height: 115%; font-family: Symbol; font-size: 11.5pt; mso-bidi-font-family: Symbol; mso-fareast-font-family: Symbol;"><span style="mso-list: Ignore;">&middot;<span style="font: 7pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="line-height: 115%;">Hand it in on time, or ask your tutor for an extension if you need one. If you don't and you hand it in late you may be faced with a penalty, or no mark at all. Even if your tutor does take pity and agree to mark it you could be stuck with a long wait for them to return it to you.</span></p>
+<p><!--[if gte mso 10]> <mce:style><!   /* Style Definitions */  table.MsoNormalTable 	{mso-style-name:"Table Normal"; 	mso-tstyle-rowband-size:0; 	mso-tstyle-colband-size:0; 	mso-style-noshow:yes; 	mso-style-priority:99; 	mso-style-qformat:yes; 	mso-style-parent:""; 	mso-padding-alt:0in 5.4pt 0in 5.4pt; 	mso-para-margin-top:0in; 	mso-para-margin-right:0in; 	mso-para-margin-bottom:10.0pt; 	mso-para-margin-left:0in; 	line-height:115%; 	mso-pagination:widow-orphan; 	font-size:11.0pt; 	font-family:"Calibri","sans-serif"; 	mso-ascii-font-family:Calibri; 	mso-ascii-theme-font:minor-latin; 	mso-hansi-font-family:Calibri; 	mso-hansi-theme-font:minor-latin;}  > <! [endif]  ></p>
+<h1>Before you start</h1>
+<pre><strong>Read the question:</strong> Reread it and then read it again. What
+is it asking exactly? You may write a fabulous essay but if you don't answer
+the question you could get a mark of zero. Underline the key points that need
+to be addressed and make sure you cover all of them - not just the one that
+interests you most.</pre>
+<pre><strong>Research the topic:</strong> Know what you're talking about before
+you get going. If you have plenty of time do both the core reading and some of
+the more obscure. If not, at least read the core text. When writing notes, put
+down the title of the book, the author, publisher and page number. This may
+seem tedious but it saves you hours when it comes to writing your bibliography.
+</pre>
+<pre><strong>Do a plan:</strong> Whether you like sprawling 'spider diagrams' or
+simple lists, planning is essential to writing a good essay. Scribble down
+everything you think is important and relevant to the question then formulate
+this into a plan. Work out your main points, the best people to quote, and how
+you are going to answer the question. </pre>
+<pre>Presentation </pre>
+<ul type="disc">
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Use a word
+     processor rather than pen and paper, not only will it look more
+     professional, it's easier to make changes without having to rewrite the
+     whole thing. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Remember
+     to save the document regularly, both on disk and on your hard drive. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Make sure
+     you type the title of the essay and your name at the top of the piece of
+     paper in bold, unless your department has special rules about
+     presentation. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Use a
+     standard font such as Times New Roman or Arial, size 12. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Don't use
+     colours for your text, black ink on white paper is best. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Double
+     space your lines to allow room for the marker's comments. </pre>
+</li>
+<li class="MsoNormal" style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;" mce_style="mso-margin-top-alt: auto; mso-margin-bottom-alt: auto; line-height: normal; mso-list: l0 level1 lfo1; tab-stops: list .5in;">
+<pre>Number
+     your pages and include a word count if required. </pre>
+</li>
+</ul>
+<pre>The structure </pre>
+<pre><strong>The introduction:</strong> Your first paragraph should restate the
+question and say how you are going to answer it. </pre>
+<pre><strong>The middle:</strong> This is the main body of the essay. You need to
+discuss the main points of your answer clearly in a logical order, backing up
+your points with research and quotes. </pre>
+<pre><strong>The conclusion:</strong> This is where you must draw together all
+your loose threads and state your answer more concisely. </pre>
+<pre>Be original </pre>
+<pre>Try not to regurgitate lecture notes word for word. By all means cover the
+points, but use your own words, and back it up with material from your own
+reading. Equally, don't express your own opinion unless it has been asked for;
+replace 'I think' with more generic, impersonal pronouns (e.g 'Professor Smith
+suggests...' or 'some might say that...').</pre>
+<pre>The same goes for copying chunks out of books, it is better to concisely
+quote books, especially as you are unlikely to fox your tutors. They will have
+marked hundreds of essays on your topic and know when you are ripping someone
+else off. It's better to make a point yourself and then back it up with a quote
+or to quote someone, and then expand the point yourself. </pre>
+<pre>Drafting </pre>
+<pre>Once you have written your essay print it out and read it. You should be
+able to juggle paragraphs about, dispose of chunks of waffle and generally tidy
+it all up. You may find this easier if you go away and have a coffee, or leave
+it overnight before coming back to it with a fresh, more objective head on.
+Sometimes it helps to get a second opinion too - ask a friend to read through
+the essay and give you some constructive criticism. They don't need to know
+heaps about the subject, just comment on how it all reads and flows.</pre>
+<pre>Once you have a concise essay, make the changes to your document, spell
+check and proofread it for any grammatical and spelling errors that your PC
+didn't pick up. Check the main facts and dates and make any final changes to
+your document. </pre>
+<pre>References </pre>
+<pre>If you omit these or do them poorly you will often lose marks so it is
+important to treat this seriously. Your department should have some guidelines
+on how they prefer you to do these, so ask for a copy and refer to it. You
+could include footnotes at the bottom of each page referencing any quotes or
+studies you have mentioned, or you could include the references in the body of
+the essay. </pre>
+<pre>Bibliography </pre>
+<pre>This goes at the end of your essay under the title 'Bibliography'. It is
+basically a long list of all the books and research papers that you have
+referred to for your essay, be it for one quote or whole chapters. Make sure
+this includes all the books that you have referenced in your footnotes and
+those that you used for background reading. Again, your department probably has
+guidelines on how they prefer this done, but it is usually alphabetical and
+looks similar to this:</pre>
+<pre>Always underline the titles of books, whether in your essay, the footnotes
+or the bibliography. </pre>
+<pre>Handing it in</pre>
+<pre>Hand it in on time, or ask your tutor for an extension if you need one. If you don't and you hand it in late you may be faced with a penalty, or no mark at all. Even if your tutor does take pity and agree to mark it you could be stuck with a long wait for them to return it to you.</p--></p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1365679413.jpg" alt="How to Write an Essay" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

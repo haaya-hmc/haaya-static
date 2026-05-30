@@ -1,0 +1,452 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / Gallery / </title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+<div class="grid_12"><div  class="sectionheading">Gallery</div></div><div class="clear"></div>
+
+<div class="clear"></div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s137" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">7</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1292866939.jpg" width="220" alt="Haaya Girls" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Girls</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s135" title="Brief description"><img src="images/galleryover.png"></a>
+<div class="gallerynum">9</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1292616931.jpg" width="220" alt="Haaya Eid Dinner 2005" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Eid Dinner 2005</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s136" title="??"><img src="images/galleryover.png"></a>
+<div class="gallerynum">14</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1292616875.jpg" width="220" alt="Haaya Boys" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Boys</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s139" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">8</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1292932571.jpg" width="220" alt="Orienteering Trip" /><br />
+</div>
+<div class="gallerytext"><strong>Orienteering Trip</strong></div>
+</div>
+</div>
+</div><div class="clear"></div><div class="clear"></div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s141" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">8</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295263968.jpg" width="220" alt="Hounslow Youth Service Financial Cuts Protest Jan 2011" /><br />
+</div>
+<div class="gallerytext"><strong>Hounslow Youth Service Financial Cuts Protest Jan 2011</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s142" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">8</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295874884.jpg" width="220" alt="Haaya CV Workshop 2006" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya CV Workshop 2006</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s143" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">5</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295879459.jpg" width="220" alt="Haaya Supplementary School" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Supplementary School</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s144" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">8</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295881577.jpg" width="220" alt="Haaya Racism Workshop " /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Racism Workshop </strong></div>
+</div>
+</div>
+</div><div class="clear"></div><div class="clear"></div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s145" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">6</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295884386.jpg" width="220" alt="Haaya Girls Day Trip to Thorpe Park" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Girls Day Trip to Thorpe Park</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s146" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">10</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295886426.jpg" width="220" alt="Girls Kayaking Trip" /><br />
+</div>
+<div class="gallerytext"><strong>Girls Kayaking Trip</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s147" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">5</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295956154.jpg" width="220" alt="Haaya Drugs Workshop" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Drugs Workshop</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s148" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">7</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1295957500.jpg" width="220" alt="Haaya Girls Indoor Sports" /><br />
+</div>
+<div class="gallerytext"><strong>Haaya Girls Indoor Sports</strong></div>
+</div>
+</div>
+</div><div class="clear"></div><div class="clear"></div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s149" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">12</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1297248766.jpg" width="220" alt="Hounslow Community Fun Fair organized by HAAYA" /><br />
+</div>
+<div class="gallerytext"><strong>Hounslow Community Fun Fair organized by HAAYA</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s150" title=""><img src="images/galleryover.png"></a>
+<div class="gallerynum">6</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/small1377855626.jpg" width="220" alt="Snowdonia Challenge 2013" /><br />
+</div>
+<div class="gallerytext"><strong>Snowdonia Challenge 2013</strong></div>
+</div>
+</div>
+</div>
+<div class="grid_3">
+<div class="galleryholder">
+<div class="galleryover">
+<a href="gallery-s152" title="Row Row Row..."><img src="images/galleryover.png"></a>
+<div class="gallerynum">0</div>
+</div>
+<div class="gallery">
+<div class="galleryimage">
+<img src="assets/articleimages/" width="220" alt="Row for Charity" /><br />
+</div>
+<div class="gallerytext"><strong>Row for Charity</strong></div>
+</div>
+</div>
+</div><div class="clear"></div>
+
+
+
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,319 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / Topics / Stop and Search: Know Your Rights</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="topics">Topics</a></div>
+<div class="sectionheading">Topics</div>
+
+<div id="story">
+<div class="story_title">Stop and Search: Know Your Rights</div><div class="story_date">25 December 2010</div>
+<p><strong><span style="text-decoration: underline;">Know Your Statistics!</span></strong></p>
+<p>Tens of thousands of people have been stopped in the street and searched unlawfully under controversial section 44 anti-terrorism powers, the Home Office has revealed in <a href="./uk/2010/jun/10/anti-terror-law-illegal-stop-search/index.html" target="_blank">June 2009</a>.</p>
+<p>Counter-terrorism efforts by police include the use of Section 44, which permits police the use of stop and search against anyone in any area, on grounds of suspicion of terrorism. This police power is part of the Terrorism Act 2000. Prior to this, police could only stop individuals on the basis of reasonable suspicion of criminal activity, and provided certain criteria where met. With section 44, such criteriaare no longer necessary, due to the urgency of the counterterrorism eff orts which section 44 is supposedly for.</p>
+<p>Most of the searches have been done by London Metropolitan Police, which leapt after the attempted bombings of West End London. Regular stop and search frequency also increased for the fourth successive time in a row, reaching over 1 million. Again, like the Section 44 stop and searches, most of the ordinary stop and searches where carried out in London. Given that 90% of section 44 stops where in London alone and most ordinary stops where also in London, let&rsquo;s assume 90% of these stops where undertaken in the capital.</p>
+<p>With a population of 7.5 million, that means that over 1 in 6 of us have been stopped and searched by police in London alone, all within a year. In addition, of the section 44 stops from the 124,687 a total of 1,271 arrests where made related to non-terrorist off ences, where only 73 could be connected to terrorism. That equates to less that 0.06% of section 44 stop and searches leading to a related arrest.</p>
+<p>This clearly indicates that police powers from legislation put in place to tackle terrorism are being<br />highly abused. Both opposition parties had views on this Lib Dem spokesperson - Chris Huhne &ldquo;There is a real risk that indiscriminate or excessive use of stop and search may alienate the communities we rely most on for intelligence, which is a far more crucial tool in the fi ght against terrorism.&rdquo;</p>
+<p>There is a real concern, not just by MPs, but also by civil liberty campaigners and us regular folk. A<br />danger is that police are alienating themselves against the public, particularly after the G20 protest<br />mistakes where Ian Tomlinson later died. And it&rsquo;s not just the general public, but ethnic groups, with black people eight times more likely to be stopped. Home Offi ce minister Vernon Coaker feels it is important that police have the right powers to fight terrorism, who recently said "stop and search is aimed at disrupting crime and responding to intelligence and levels of risk. It is an important tool &ndash; helping to tackle knife crime and to fight terrorism." Gareth Crossman from Civil rights group Liberty does recognise terrorist threats, although states that "exceptional powers of stopand-search without suspicion should only be used when facing specifi c threats&rdquo;.</p>
+<p><strong><span style="text-decoration: underline;">Know Your Rights!</span></strong></p>
+<p>Police do have authority, but that does not mean they can talk to you any way they like. You have the right to be talked to fairly and with respect. Just remember that you have done nothing wrong so keep your cool. And I guess for those who have done something against the law, it&rsquo;s the same advice, keep cool and relaxed as screaming and shouting will just make matters worse.</p>
+<p><strong>Stopped</strong></p>
+<p>If you&rsquo;re stopped by police, you have the right to ask for:</p>
+<ul>
+<li>Name(s) of the officer(s)</li>
+<li>The station where they are based</li>
+<li>Why they have stopped you</li>
+</ul>
+<p>If you are asked, you must give your name and address but you are not obliged to answer any legal questions without advice from legal aid. Your clothing (only the outer layer) can be searched if you are suspected of carrying:</p>
+<ul>
+<li>Controlled drugs</li>
+<li>Offensive weapon or firearms</li>
+<li>Carrying a sharp article (e.g.knives, screw drivers)</li>
+<li>Carrying stolen goods</li>
+</ul>
+<p>If you are in a coach or train going to or you have arrived at a sports stadium If you think you are being unlawfully searched, the advice given is to allow the search to commence but take lawful action later. Resisting arrest will not do you any favours.</p>
+<p><strong>Arrested</strong></p>
+<p>You always have the right:</p>
+<p>To be treated humanely and with respect</p>
+<ul>
+<li>To see the written codes governing your rights and how you are treated</li>
+<li>To speak to the custody offi cer (the offi cer who must look after your welfare) to know why you have been arrested</li>
+<li>Have a phone call made to let someone know about your arrest</li>
+<li>To consult your solicitor alone </li>
+</ul>
+<p>If you are under the age of 17 police cannot question you at a police station without a parent or carer present. If they are not present then an appropriate adult must be found e.g. a relative or family friend.</p>
+<p>The police can only keep you for a certain period of time - normally a maximum of 24 hours (36 hours for a serious offence). Whatever your age, you have the right to speak to the free duty solicitor to obtain advice. Always ask for the solicitor. It is always recommended that you answer no comment to questions, do not write or sign statement until you ,have seen a solicitor.</p>
+<p><strong>Court</strong></p>
+<p>If you have to go to court and are aged 10 -17 you are taken to the Youth Court. If you are 18 and above, you will go to the Magistrates Court. At court you will be found either guilty, not guilty or the case could be dropped. If you are found not guilty you are free to go and also get back any property of yours that the Police have.</p>
+<p><strong>Wrongful Arrest</strong></p>
+<p>If you want to challenge anything the police have done, then try and get the names and addresses of any witnesses.</p>
+<p>Also it is handy to make a written record of the event. It should be witnessed, dated and signed. If you are injured or property is damaged then take photographs or video recordings as soon as possible and have physical injuries medically examined.</p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1293240777.jpg" alt="Stop and Search: Know Your Rights" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,304 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / News / What to do after GCSEs</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="news">News</a></div>
+<div class="sectionheading">News</div>
+
+<div id="story">
+<div class="story_title">What to do after GCSEs</div><div class="story_date">10 August 2015</div>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><strong><span style="font-size: 12.0pt;" lang="EN-US">Do you know what to do after GCSEs? Read our simple guide to what you can do next&hellip;</span></strong></p>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US"><strong>NVQS</strong></span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">NVQs (National Vocational Qualifications) involve doing practical, work-related tasks in the workplace or in settings similar to the workplace &ndash; like a carpentry or garage workshop within a college if you&rsquo;re training to become a carpenter or a car mechanic, for example. Many employers allow you to study for an NVQ in work time and NVQs are available in hundreds of different subjects &ndash; the most popular of which are Business and Administration, Hairdressing, Supporting Teaching (Teaching Assistant), Team Leading, Childcare and Education and Health &amp; Social Care. Most courses are run from Levels 1-5.</span></p>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US"><strong>BTECs</strong></span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">BTECs are widely recognised work-related qualifications which are well suited to people of differing age groups and abilities. BTECs offer a practical, flexible, real world way to learn about a subject and there are 2000 different subjects you could choose to study ranging from Applied Science to Public and Uniformed Services. BTECs are graded by using a Pass (P), Merit (M), Distinction (D) and Distinction* (D*) scale and also carry valuable UCAS tariff points for anyone thinking about going on to study a degree at university. BTECs are awarded by the Edexcel exam board and can be taken at different ability levels so you could choose to study for a BTEC certificate, a BTEC Subsidiary Diploma or a BTEC National Diploma, to name but a few. BTECs are available at various different academic levels, from pre-GCSE to the equivalent of degree level.</span></p>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US"><strong>HNCs and HNDs</strong></span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><a href="./higher-education/index.html"><span style="font-size: 12.0pt;" lang="EN-US">HNCs (Higher National Certificate) and HNDs (Higher National Diploma)</span></a><span style="font-size: 12.0pt;" lang="EN-US"> can be studied either part time or full time at a college of further education. They are similar to BTECs in that you take them in order to gain the skills you need to do a particular job. HNCs and HNDs are highly valued by employers and to study for an HNC you&rsquo;ll need previous qualifications such as GCSEs and for an HND you&rsquo;ll need at least one A-level under your belt. When you have passed your course an HNC or an HND will gain you entry onto the second year of a degree course at university. Sometimes, having an HND will even allow you to join a degree course in the third year.</span></p>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US"><strong>A-levels</strong></span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">A-levels are qualifications which follow on from GCSEs. They are usually studied full time, over two years at school sixth-forms or colleges of further education. There are hundreds of subjects you could choose to study at A-level which fall into several practical or traditionally academic categories which include the arts and humanities, languages, science, maths and technology. </span><a href="./start-levels-choose-right-mix/index.html"><span style="font-size: 12.0pt;" lang="EN-US">The combination of subjects you choose is very important as it will influence your chances of getting onto a degree course at university.</span></a><span style="font-size: 12.0pt;" lang="EN-US">&nbsp;</span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">Changes to the current A-level system are being phased in over the next two years in order to give them uniformity so that marks are consistent across all subjects, which will make it easier for universities to measure an applicant&rsquo;s true ability, no matter which subjects they have studied. A-level students will be tested on their knowledge and understanding of the whole subject, not just facts and figures and will take one set of exams at the end of their two year A-level course. At the moment, A-levels students are tested in a modular way, i.e. coursework is marked at regular intervals throughout the two-year course.</span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">AS levels, a stand-alone qualification, are currently taken in the first year of the two-year course but they may well disappear altogether once the new A-levels have been in place for a time.</span></p>
+<p class="MsoNormal" style="margin: 18.75pt 0cm 7.5pt; line-height: 12pt; background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US"><strong>Apprenticeships</strong></span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">You can do an apprenticeship from the age of 16 while you&rsquo;re still in school and if you live in England but you&rsquo;re not in full time education. It&rsquo;s a way of learning the skills you&rsquo;ll need to do a specific job, and to advance your career prospects whilst earning a wage.</span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><a href="./apprenticeship-root/index.html"><span style="font-size: 12.0pt;" lang="EN-US">Doing an apprenticeship is a good option</span></a><span style="font-size: 12.0pt;" lang="EN-US"> for young people who don&rsquo;t want to go into full time, further education or to university but who would like to gain nationally recognised, work-related qualifications and further their career in a practical, hands-on environment, gaining skills by working alongside experienced professionals.</span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">To get on to an apprenticeship you may need up to five GCSEs at grade A* to C, including English and maths and an apprenticeship usually takes between one and three years to complete.</span></p>
+<p class="MsoNormal" style="background-image: initial; background-attachment: initial; background-size: initial; background-origin: initial; background-clip: initial; background-position: initial; background-repeat: initial;"><span style="font-size: 12.0pt;" lang="EN-US">There are </span><a href="./apprenticeships/index.html"><span style="font-size: 12.0pt;" lang="EN-US">three different levels of apprenticeship</span></a><span style="font-size: 12.0pt;" lang="EN-US">. An Intermediate apprenticeship is the equivalent to 5 GCSE passes. An Advanced apprenticeship is equivalent to 2 A-level passes and a Higher apprenticeship can lead to an NVQ Level 4 and above or a foundation degree.</span></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">&nbsp;</span></strong></p>
+<p class="MsoNormal"><strong><span style="text-decoration: underline;"><span style="font-size: 12.0pt; line-height: 107%;">If you need more information and Advice&nbsp;</span></span></strong><strong><span style="text-decoration: underline;"><span style="font-size: 12.0pt; line-height: 107%;">drop in to</span></span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">The Connexions Centre&nbsp; (The Attic )</span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">The Hounslow Library </span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">Treaty Centre &ndash; Hounslow High Street &ndash; Hounslow TW3 1ES </span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">Opening Hrs </span></strong></p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">Monday to Friday 1.30pm &ndash; 5pm (No Appointment necessary) </span></strong></p>
+<p>&nbsp;</p>
+<p class="MsoNormal"><strong><span style="font-size: 12.0pt; line-height: 107%;">&nbsp;</span></strong></p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1439241664.png" alt="What to do after GCSEs" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

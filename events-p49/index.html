@@ -1,0 +1,307 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / Events / </title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="events">Events</a></div>
+<div class="sectionheading">Events</div>
+
+<div id="story">
+<div class="eventbigdate">
+24 August 2013</div>
+<div class="story_title">Snowdonia Challenge 2013</div>
+CLIMB MOUNT SNOWDON  Join HAAYA this summer and climb the highest Mountain in England and Wales and rise money for HAAYA Community Centre. Click Snowdonia Challenge Registration to join the team  Snowdonia, home to some of the most stunning scenery in the UK. From flowing lakes to gushing waterfalls, gentle strolls to adventurous ascents and even the sound of the choo choo train will delight you and the view comes for free! Appreciate these scenes from the highest peak in England and Wales with HAAYA and climb in high spirits  Why should I join  The Snowdon trek is a fun and fantastic opportunity to get together with your friends, family and raise money to support our work and help HAAYA build its Community Centre.  For those of you who have never climbed Mount Snowdon before, it’s a great achievement in itself and something you can be proud of. We also have inspirational talks and activities planned during the trip to keep you motivated and a free goody bag for each participant.... making this one day out you don’t want to miss!  How will make a difference?  All Money raised will go towards the building the HAAYA Community Centre in Hounslow. We are asking each Challenge participant to raise just £250.00.  Project mission The construction of a purpose-built, self-sufficient community centre, it will be modern and contemporary.  The Community centre should be of simple structure and cost effective to construct, with particular emphasis given to best value sustainability and long term maintenance. Its institutional purpose and function will be to empower and enable young people to achieve their true and full potential in their spiritual, educational, physical, socio-economic and cultural aspirations, whilst inspiring them to play a participatory role in the development of the wider community.  The Process  We have instructed a firm of architects to perform a feasibility study on the property and the maximum potential that can be gained from the site. Our aim is to have 3 level constructions with middle level for classes and a lower level hall for all the community.   The Appeal In order to begin construction of the new Centre, we have started fundraising for this important project. The total project will cost £150,000 and we are looking to raise this amount by December 2013 and need your help in doing so.  How do I take part?   To confirm your place (and coach seat if      required) fill in our online registering form and pay a small deposit.      (£50 non-refundable deposit). Book early to avoid disappointment as space      are limited.     Set up your fundraising page on http://www.justgiving.com/haaya to collect donations      online.    Download the sponsorship form our website www.haaya.com to collect donations in      person.   Cost and Eligibility Criteria:   Registration Fee: £50  Sponsorship Target: £250  Date: Saturday 24th August 2013  Departure Time: 7.00am  How can you help?   Ask      friends and colleagues to sponsor those who are participating. Invite      family and friends to join in or work as part of a team. Approach      local businesses and groups to support us. Set      up a fundraising page of your own on our website. Promote      the event, campaign and fundraising pages through Facebook and Twitter. Email      your contacts and make sure they know about the Challenge. Hand out flyers and posters in your local school, youth club,      masjid and places of prayer and local area.    Your challenge is to raise just £250 and join a group of enthusiastic, compassionate and dedicated people.   ARE YOU UP FOR THE CHALLENGE!   We Will INSPIRE you to Enjoy  Download Information Pack: Information Pack
+
+
+<table  cellspacing="0" cellpadding="0" class="EventTable">
+  <tr>
+    <td class="EventTableCol1"  valign="top" >Date:</td>
+    <td  valign="top" >24 August 2013</td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Venue:</td>
+    <td valign="top" >Snowdonia National Park – 
+Wales - LL55 4TT</td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Time:</td>
+    <td valign="top" >7am - 11pm </td>
+  </tr>
+  <tr>
+    <td class="EventTableCol1" valign="top" >Contact:</td>
+    <td>07947254494 
+info@haaya.com</td>
+  </tr>
+
+
+</table>
+
+
+<div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1371498810.png" alt="Snowdonia Challenge 2013" /></div>
+<div class="story_brief">Are you up to the challenge of trekking on the largest mountains in England and Wales? Quick, sign up as spaces are filling fast !</div>
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

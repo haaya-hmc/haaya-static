@@ -1,0 +1,518 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / The Team / </title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+<div id="story">
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+<div class="grid_12"><div class="sectionheading">The Team</div></div><div class="clear"></div>
+
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Temoor Khan - Trustee</div>
+<p>Temoor Khan, graduated in Accounting &amp; Finance. He subsequently went on to complete his training contract within the Investment Management Group at a Big Four&nbsp; accountancy and professional services firm where he gained his professional qualification. Temoor is a member of a number of financial services bodies including; the Securities and Investments Institute and is a certified Prince 2 project manager.</p>
+<p>Outside of work he has been involved in several community projects including&nbsp;youth mentoring and outreach work. Temoor is an avid supporter of the voluntary sector and has been passionately involved with community and environmental issues. He is married and resides in London with his wife and currently works within the financial services sector.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1292942025.jpg" alt="Temoor Khan - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Suhel Miah - Trustee</div>
+<p>A local businessman and founding member of Haaya, Suhel has been involved in professional youth work for over 10 years. He has worked in a variety of voluntary sector organisations and is currently a Connexions Personal Advisor for Hounslow Youth Services. He resides in Hounslow with his wife and three children.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1293131773.jpg" alt="Suhel Miah - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Imran Hamid - Trustee</div>
+<p>A Projects Director at MDUK Media Ltd, a full-service creative design, digital marketing and communications agency based in West London, Imran is a Masters holder in Management from Brunel University and law graduate from the College of Law. The current chair of HAAYA, he has worked in the voluntary sector for over 15 years, holding a passion for community welfare and social development. Married with four children, he is on the board of a grant-funding body, the Better Community Business Network and is a trustee at the West London Islamic Centre in Ealing.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1451407890.jpg" alt="Imran Hamid - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Danielle Hutchinson - Trustee</div>
+<p>Danielle Hutchinson is a Detached Youth Worker for the London Borough of Hounslow and studied a BA in&nbsp;Applied Socail Science, Community Development and Youth Work at Goldsmiths University. She&nbsp;had been&nbsp;voulnteering with HAAYA as part of her degree and is now a trustee on the board.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366118487.jpg" alt="Danielle Hutchinson - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Fuad Uddin - Trustee </div>
+<p><br />Fuad is a long standing and dedicated trustee of Haaya. The Deputy CEO and Development Manager at CVS Brent his specialities include organisational development, project management, efficiency management and IT.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1451407267.jpg" alt="Fuad Uddin - Trustee "  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">El Hadi El Naeem - Trustee</div>
+<p>A graduate from the Islamic University of Khartoum in Sudan&nbsp;Mr&nbsp;El Hadi&nbsp;attained a Higher Diploma in Islamic studies from the Islamic University. He has continued to pursue education by completing a higher Diploma in Norway and Masters Degree from Malmo University in Sweden. Mr El Hadi is well travelled and has a good understanding of various communities and cultures.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1451408329.png" alt="El Hadi El Naeem - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Mariam Filali (volunteer)</div>
+<p>&nbsp;</p>
+<p class="MsoNormal" style="margin: 0in 0in 10pt;">Mariam Filali obtained&nbsp;a BSc in Information Systems from the University of Westminster and recently became a volunteer at Haaya helping out at Haayas girls club and other events.</p>
+<p>&nbsp;</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366118727.jpg" alt="Mariam Filali (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Mosoud Uddin (volunteer)</div>
+<p>Mosoud Uddin holds a degree in Social Sciences from Roehampton University and has been with HAAYA since March 2010.&nbsp; In his youth, Mosoud used to attend the Boys' Club and is currently a youth worker for HAAYA.&nbsp; He is an advocate of education, who is qualified in CETL to teach English as a foreign language and currently works in the learning resources department for West Thames College.&nbsp; Mosoud has ambitions to teach English to disadvantaged members of the community and overseas.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1293132556.jpg" alt="Mosoud Uddin (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Rehan Khan - Trustee</div>
+<div>Rehan graduated from SOAS with a degree in Development Economics (BSc Hons) and has since worked for global Financial Services firms. Rehan has traveled extensively and also volunteered in a Orphanage in Indonesia, teaching English. Since joining the Haaya team in May 2013 he has been involved with projects such as the Snowdonia challenge, community fair and Ben Nevis challenge. Overall, he is motivated by helping young people from his community fulfill their aspirations.&nbsp;</div>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1413388319.jpg" alt="Rehan Khan - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Moynul Islam - Trustee</div>
+<p>An IT professional by day, Moynul has been helping to run the boys club for many years.&nbsp;He has dedicated his time on various projects to engage the&nbsp;local youth.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1451410019.jpg" alt="Moynul Islam - Trustee"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Fariat Islam (volunteer)</div>
+<p>Up and coming volunteer....</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366123604.jpg" alt="Fariat Islam (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Ishak Islam (volunteer)</div>
+<p>Up and coming volunteer.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366123638.jpg" alt="Ishak Islam (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Junaid  (volunteer)</div>
+<p>Up and coming volunteer.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366123685.jpg" alt="Junaid  (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Bilal (volunteer)</div>
+<p>Up and coming volunteer.</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366123960.jpg" alt="Bilal (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+
+<div class="grid_7">
+<div id="story">
+<div class="story_title">Tareq (volunteer)</div>
+<p>Up and coming volunteer</p>
+</div>
+</div>
+
+
+<div class="grid_5">
+<div class="teamthumb"><img src="assets/articleimages/small1366907926.jpg" alt="Tareq (volunteer)"  /></div>
+</div>
+
+
+<div class="clear"></div>
+<div class="grid_12"><hr /></div><div class="clear"></div>
+
+
+</div> <!-- story ends -->
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

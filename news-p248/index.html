@@ -1,0 +1,316 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / News / A Level/GCSE Results</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="news">News</a></div>
+<div class="sectionheading">News</div>
+
+<div id="story">
+<div class="story_title">A Level/GCSE Results</div><div class="story_date">19 August 2015</div>
+<p class="MsoNormal" style="margin-bottom: 3pt;"><em><span style="font-size: 22.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; color: #58267e; mso-fareast-language: EN-GB;">Not sure what to do next?</span></em><strong><span style="font-size: 22.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; color: #58267e; mso-fareast-language: EN-GB;"></span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom: 3pt;"><strong><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Hounslow Connexions Service will be holding drop in sessions </span></strong></p>
+<p class="MsoListParagraph" style="margin-bottom: 3pt; text-indent: -18pt;"><!--[if !supportLists]--><span style="font-size: 14.0pt; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-fareast-language: EN-GB;">&middot;<span style="font-stretch: normal; font-size: 7pt; font-family: 'Times New Roman';">&nbsp; &nbsp; &nbsp; </span></span><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Get free impartial advice and guidance on the range of options available to you</span></p>
+<p class="MsoListParagraph" style="margin-bottom: 3pt; text-indent: -18pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">&nbsp;</span><span style="font-family: Arial, sans-serif; font-size: 14pt; text-indent: -17.85pt;">&nbsp; &nbsp; &nbsp;Find out about apprenticeship opportunities and get support to apply for current live vacancies</span></p>
+<p class="MsoNormal" style="margin-bottom: 12pt;"><strong><em><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">What now?</span></em></strong></p>
+<p class="MsoNormal" style="margin-bottom: 12pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Bring this flier with you to the main reception desk in the Treaty Centre Library or on the Careers Coach and you will be directed to a Connexions Personal Adviser</span></p>
+<p class="MsoNormal" style="margin-bottom: 12pt;"><strong><em><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Where?</span></em></strong></p>
+<table class="MsoTableGrid" style="width: 515.7pt; border-collapse: collapse; border: none; mso-yfti-tbllook: 1184; mso-padding-alt: 0cm 5.4pt 0cm 5.4pt; mso-border-insideh: none; mso-border-insidev: none;" border="0" cellspacing="0" cellpadding="0" width="1031">
+<tbody>
+<tr style="mso-yfti-irow: 0; mso-yfti-firstrow: yes; height: 156.65pt;">
+<td style="width: 274.75pt; padding: 0cm 5.4pt 0cm 5.4pt; height: 156.65pt;" width="550" valign="top">
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;"><strong><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">The Attic - Hounslow Library</span></strong></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Treaty   Centre </span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Hounslow   &nbsp;High Street </span></p>
+<p class="MsoNormal" style="margin-bottom: 8pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">TW3 1ES</span></p>
+<p class="MsoNormal" style="margin-bottom: 8pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Between Thursday 13<sup>th&nbsp; </sup>and Friday 28<sup>th</sup> August <em>(Monday &ndash; Friday only)</em></span></p>
+<p class="MsoNormal" style="margin-bottom: 8pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">From 10am - 5:30pm</span></p>
+<p class="MsoNormal" style="margin-bottom: 8pt;">&nbsp;</p>
+<p class="MsoNormal"><strong><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Hounslow &nbsp;Careers &nbsp;Coach</span></strong></p>
+<p class="MsoNormal"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Asda Feltham (</span><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; color: #222222;">The Centre)</span><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;"></span></p>
+<p class="MsoNormal"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; color: #222222;">Tilley Road</span></p>
+<p class="MsoNormal"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; color: #222222;">Feltham</span></p>
+<p class="MsoNormal"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; color: #222222;">TW13 4BH</span><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;"></span></p>
+<p class="MsoNormal"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">On the following dates </span></p>
+<p class="MsoListParagraphCxSpFirst" style="text-indent: -18.0pt; mso-list: l0 level1 lfo1;"><!--[if !supportLists]--><span style="font-size: 14.0pt; line-height: 107%; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-fareast-language: EN-GB;">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Wednesday 19th August</span></p>
+<p class="MsoListParagraphCxSpMiddle" style="text-indent: -18.0pt; mso-list: l0 level1 lfo1;"><!--[if !supportLists]--><span style="font-size: 14.0pt; line-height: 107%; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-fareast-language: EN-GB;">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Wednesday 26<sup>th</sup> August</span></p>
+<p class="MsoListParagraphCxSpLast" style="text-indent: -18.0pt; mso-list: l0 level1 lfo1;"><!--[if !supportLists]--><span style="font-size: 14.0pt; line-height: 107%; font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-fareast-language: EN-GB;">&middot;<span style="font-stretch: normal; font-size: 7pt; line-height: normal; font-family: 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><!--[endif]--><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Wednesday 2<sup>nd</sup> September<strong> </strong></span></p>
+<p class="MsoNormal" style="margin-bottom: 8pt;"><span style="font-size: 14.0pt; line-height: 107%; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-ansi-language: EN-GB; mso-fareast-language: EN-GB; mso-bidi-language: AR-SA;">From 11.30am &ndash; 4.30pm</span></p>
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;"><span style="font-size: 14.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">&nbsp;</span></p>
+</td>
+<td style="width: 240.95pt; padding: 0cm 5.4pt 0cm 5.4pt; height: 156.65pt;" width="482" valign="top">
+<p class="MsoNormal" style="margin-bottom: 0.0001pt;"><em style="text-align: center;"><span style="font-size: 12.0pt; font-family: &quot;Arial&quot;,sans-serif; mso-fareast-font-family: &quot;Times New Roman&quot;; mso-fareast-language: EN-GB;">Should you have any questions please contact us on </span></em><em style="text-align: center;"><span style="font-size: 12.0pt; font-family: &quot;Arial&quot;,sans-serif; color: #333333;">0208 577 5478</span></em></p>
+</td>
+</tr>
+</tbody>
+</table><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1439982114.png" alt="A Level/GCSE Results" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

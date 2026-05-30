@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-GB" >
+<head>
+		<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=0" /><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta name="format-detection" content="telephone=no"><script type="text/javascript">var ajaxurl = "/wp-admin/admin-ajax.php";</script><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+		<style id="critical-path-css" type="text/css">
+			/* non cached */ body,html{width:100%;height:100%;margin:0;padding:0}.page-preloader{top:0;left:0;z-index:999;position:fixed;height:100%;width:100%;text-align:center}.preloader-preview-area{-webkit-animation-delay:-.2s;animation-delay:-.2s;top:50%;-webkit-transform:translateY(100%);-ms-transform:translateY(100%);transform:translateY(100%);margin-top:10px;max-height:calc(50% - 20px);opacity:1;width:100%;text-align:center;position:absolute}.preloader-logo{max-width:90%;top:50%;-webkit-transform:translateY(-100%);-ms-transform:translateY(-100%);transform:translateY(-100%);margin:-10px auto 0 auto;max-height:calc(50% - 20px);opacity:1;position:relative}.ball-pulse>div{width:15px;height:15px;border-radius:100%;margin:2px;-webkit-animation-fill-mode:both;animation-fill-mode:both;display:inline-block;-webkit-animation:ball-pulse .75s infinite cubic-bezier(.2,.68,.18,1.08);animation:ball-pulse .75s infinite cubic-bezier(.2,.68,.18,1.08)}.ball-pulse>div:nth-child(1){-webkit-animation-delay:-.36s;animation-delay:-.36s}.ball-pulse>div:nth-child(2){-webkit-animation-delay:-.24s;animation-delay:-.24s}.ball-pulse>div:nth-child(3){-webkit-animation-delay:-.12s;animation-delay:-.12s}@-webkit-keyframes ball-pulse{0%{-webkit-transform:scale(1);transform:scale(1);opacity:1}45%{-webkit-transform:scale(.1);transform:scale(.1);opacity:.7}80%{-webkit-transform:scale(1);transform:scale(1);opacity:1}}@keyframes ball-pulse{0%{-webkit-transform:scale(1);transform:scale(1);opacity:1}45%{-webkit-transform:scale(.1);transform:scale(.1);opacity:.7}80%{-webkit-transform:scale(1);transform:scale(1);opacity:1}}.ball-clip-rotate-pulse{position:relative;-webkit-transform:translateY(-15px) translateX(-10px);-ms-transform:translateY(-15px) translateX(-10px);transform:translateY(-15px) translateX(-10px);display:inline-block}.ball-clip-rotate-pulse>div{-webkit-animation-fill-mode:both;animation-fill-mode:both;position:absolute;top:0;left:0;border-radius:100%}.ball-clip-rotate-pulse>div:first-child{height:36px;width:36px;top:7px;left:-7px;-webkit-animation:ball-clip-rotate-pulse-scale 1s 0s cubic-bezier(.09,.57,.49,.9) infinite;animation:ball-clip-rotate-pulse-scale 1s 0s cubic-bezier(.09,.57,.49,.9) infinite}.ball-clip-rotate-pulse>div:last-child{position:absolute;width:50px;height:50px;left:-16px;top:-2px;background:0 0;border:2px solid;-webkit-animation:ball-clip-rotate-pulse-rotate 1s 0s cubic-bezier(.09,.57,.49,.9) infinite;animation:ball-clip-rotate-pulse-rotate 1s 0s cubic-bezier(.09,.57,.49,.9) infinite;-webkit-animation-duration:1s;animation-duration:1s}@-webkit-keyframes ball-clip-rotate-pulse-rotate{0%{-webkit-transform:rotate(0) scale(1);transform:rotate(0) scale(1)}50%{-webkit-transform:rotate(180deg) scale(.6);transform:rotate(180deg) scale(.6)}100%{-webkit-transform:rotate(360deg) scale(1);transform:rotate(360deg) scale(1)}}@keyframes ball-clip-rotate-pulse-rotate{0%{-webkit-transform:rotate(0) scale(1);transform:rotate(0) scale(1)}50%{-webkit-transform:rotate(180deg) scale(.6);transform:rotate(180deg) scale(.6)}100%{-webkit-transform:rotate(360deg) scale(1);transform:rotate(360deg) scale(1)}}@-webkit-keyframes ball-clip-rotate-pulse-scale{30%{-webkit-transform:scale(.3);transform:scale(.3)}100%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes ball-clip-rotate-pulse-scale{30%{-webkit-transform:scale(.3);transform:scale(.3)}100%{-webkit-transform:scale(1);transform:scale(1)}}@-webkit-keyframes square-spin{25%{-webkit-transform:perspective(100px) rotateX(180deg) rotateY(0);transform:perspective(100px) rotateX(180deg) rotateY(0)}50%{-webkit-transform:perspective(100px) rotateX(180deg) rotateY(180deg);transform:perspective(100px) rotateX(180deg) rotateY(180deg)}75%{-webkit-transform:perspective(100px) rotateX(0) rotateY(180deg);transform:perspective(100px) rotateX(0) rotateY(180deg)}100%{-webkit-transform:perspective(100px) rotateX(0) rotateY(0);transform:perspective(100px) rotateX(0) rotateY(0)}}@keyframes square-spin{25%{-webkit-transform:perspective(100px) rotateX(180deg) rotateY(0);transform:perspective(100px) rotateX(180deg) rotateY(0)}50%{-webkit-transform:perspective(100px) rotateX(180deg) rotateY(180deg);transform:perspective(100px) rotateX(180deg) rotateY(180deg)}75%{-webkit-transform:perspective(100px) rotateX(0) rotateY(180deg);transform:perspective(100px) rotateX(0) rotateY(180deg)}100%{-webkit-transform:perspective(100px) rotateX(0) rotateY(0);transform:perspective(100px) rotateX(0) rotateY(0)}}.square-spin{display:inline-block}.square-spin>div{-webkit-animation-fill-mode:both;animation-fill-mode:both;width:50px;height:50px;-webkit-animation:square-spin 3s 0s cubic-bezier(.09,.57,.49,.9) infinite;animation:square-spin 3s 0s cubic-bezier(.09,.57,.49,.9) infinite}.cube-transition{position:relative;-webkit-transform:translate(-25px,-25px);-ms-transform:translate(-25px,-25px);transform:translate(-25px,-25px);display:inline-block}.cube-transition>div{-webkit-animation-fill-mode:both;animation-fill-mode:both;width:15px;height:15px;position:absolute;top:-5px;left:-5px;-webkit-animation:cube-transition 1.6s 0s infinite ease-in-out;animation:cube-transition 1.6s 0s infinite ease-in-out}.cube-transition>div:last-child{-webkit-animation-delay:-.8s;animation-delay:-.8s}@-webkit-keyframes cube-transition{25%{-webkit-transform:translateX(50px) scale(.5) rotate(-90deg);transform:translateX(50px) scale(.5) rotate(-90deg)}50%{-webkit-transform:translate(50px,50px) rotate(-180deg);transform:translate(50px,50px) rotate(-180deg)}75%{-webkit-transform:translateY(50px) scale(.5) rotate(-270deg);transform:translateY(50px) scale(.5) rotate(-270deg)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}@keyframes cube-transition{25%{-webkit-transform:translateX(50px) scale(.5) rotate(-90deg);transform:translateX(50px) scale(.5) rotate(-90deg)}50%{-webkit-transform:translate(50px,50px) rotate(-180deg);transform:translate(50px,50px) rotate(-180deg)}75%{-webkit-transform:translateY(50px) scale(.5) rotate(-270deg);transform:translateY(50px) scale(.5) rotate(-270deg)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}.ball-scale>div{border-radius:100%;margin:2px;-webkit-animation-fill-mode:both;animation-fill-mode:both;display:inline-block;height:60px;width:60px;-webkit-animation:ball-scale 1s 0s ease-in-out infinite;animation:ball-scale 1s 0s ease-in-out infinite}@-webkit-keyframes ball-scale{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}@keyframes ball-scale{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}.line-scale>div{-webkit-animation-fill-mode:both;animation-fill-mode:both;display:inline-block;width:5px;height:50px;border-radius:2px;margin:2px}.line-scale>div:nth-child(1){-webkit-animation:line-scale 1s -.5s infinite cubic-bezier(.2,.68,.18,1.08);animation:line-scale 1s -.5s infinite cubic-bezier(.2,.68,.18,1.08)}.line-scale>div:nth-child(2){-webkit-animation:line-scale 1s -.4s infinite cubic-bezier(.2,.68,.18,1.08);animation:line-scale 1s -.4s infinite cubic-bezier(.2,.68,.18,1.08)}.line-scale>div:nth-child(3){-webkit-animation:line-scale 1s -.3s infinite cubic-bezier(.2,.68,.18,1.08);animation:line-scale 1s -.3s infinite cubic-bezier(.2,.68,.18,1.08)}.line-scale>div:nth-child(4){-webkit-animation:line-scale 1s -.2s infinite cubic-bezier(.2,.68,.18,1.08);animation:line-scale 1s -.2s infinite cubic-bezier(.2,.68,.18,1.08)}.line-scale>div:nth-child(5){-webkit-animation:line-scale 1s -.1s infinite cubic-bezier(.2,.68,.18,1.08);animation:line-scale 1s -.1s infinite cubic-bezier(.2,.68,.18,1.08)}@-webkit-keyframes line-scale{0%{-webkit-transform:scaley(1);transform:scaley(1)}50%{-webkit-transform:scaley(.4);transform:scaley(.4)}100%{-webkit-transform:scaley(1);transform:scaley(1)}}@keyframes line-scale{0%{-webkit-transform:scaley(1);transform:scaley(1)}50%{-webkit-transform:scaley(.4);transform:scaley(.4)}100%{-webkit-transform:scaley(1);transform:scaley(1)}}.ball-scale-multiple{position:relative;-webkit-transform:translateY(30px);-ms-transform:translateY(30px);transform:translateY(30px);display:inline-block}.ball-scale-multiple>div{border-radius:100%;-webkit-animation-fill-mode:both;animation-fill-mode:both;margin:2px;position:absolute;left:-30px;top:0;opacity:0;margin:0;width:50px;height:50px;-webkit-animation:ball-scale-multiple 1s 0s linear infinite;animation:ball-scale-multiple 1s 0s linear infinite}.ball-scale-multiple>div:nth-child(2){-webkit-animation-delay:-.2s;animation-delay:-.2s}.ball-scale-multiple>div:nth-child(3){-webkit-animation-delay:-.2s;animation-delay:-.2s}@-webkit-keyframes ball-scale-multiple{0%{-webkit-transform:scale(0);transform:scale(0);opacity:0}5%{opacity:1}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}@keyframes ball-scale-multiple{0%{-webkit-transform:scale(0);transform:scale(0);opacity:0}5%{opacity:1}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}.ball-pulse-sync{display:inline-block}.ball-pulse-sync>div{width:15px;height:15px;border-radius:100%;margin:2px;-webkit-animation-fill-mode:both;animation-fill-mode:both;display:inline-block}.ball-pulse-sync>div:nth-child(1){-webkit-animation:ball-pulse-sync .6s -.21s infinite ease-in-out;animation:ball-pulse-sync .6s -.21s infinite ease-in-out}.ball-pulse-sync>div:nth-child(2){-webkit-animation:ball-pulse-sync .6s -.14s infinite ease-in-out;animation:ball-pulse-sync .6s -.14s infinite ease-in-out}.ball-pulse-sync>div:nth-child(3){-webkit-animation:ball-pulse-sync .6s -70ms infinite ease-in-out;animation:ball-pulse-sync .6s -70ms infinite ease-in-out}@-webkit-keyframes ball-pulse-sync{33%{-webkit-transform:translateY(10px);transform:translateY(10px)}66%{-webkit-transform:translateY(-10px);transform:translateY(-10px)}100%{-webkit-transform:translateY(0);transform:translateY(0)}}@keyframes ball-pulse-sync{33%{-webkit-transform:translateY(10px);transform:translateY(10px)}66%{-webkit-transform:translateY(-10px);transform:translateY(-10px)}100%{-webkit-transform:translateY(0);transform:translateY(0)}}.transparent-circle{display:inline-block;border-top:.5em solid rgba(255,255,255,.2);border-right:.5em solid rgba(255,255,255,.2);border-bottom:.5em solid rgba(255,255,255,.2);border-left:.5em solid #fff;-webkit-transform:translateZ(0);transform:translateZ(0);-webkit-animation:transparent-circle 1.1s infinite linear;animation:transparent-circle 1.1s infinite linear;width:50px;height:50px;border-radius:50%}.transparent-circle:after{border-radius:50%;width:10em;height:10em}@-webkit-keyframes transparent-circle{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes transparent-circle{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}.ball-spin-fade-loader{position:relative;top:-10px;left:-10px;display:inline-block}.ball-spin-fade-loader>div{width:15px;height:15px;border-radius:100%;margin:2px;-webkit-animation-fill-mode:both;animation-fill-mode:both;position:absolute;-webkit-animation:ball-spin-fade-loader 1s infinite linear;animation:ball-spin-fade-loader 1s infinite linear}.ball-spin-fade-loader>div:nth-child(1){top:25px;left:0;animation-delay:-.84s;-webkit-animation-delay:-.84s}.ball-spin-fade-loader>div:nth-child(2){top:17.05px;left:17.05px;animation-delay:-.72s;-webkit-animation-delay:-.72s}.ball-spin-fade-loader>div:nth-child(3){top:0;left:25px;animation-delay:-.6s;-webkit-animation-delay:-.6s}.ball-spin-fade-loader>div:nth-child(4){top:-17.05px;left:17.05px;animation-delay:-.48s;-webkit-animation-delay:-.48s}.ball-spin-fade-loader>div:nth-child(5){top:-25px;left:0;animation-delay:-.36s;-webkit-animation-delay:-.36s}.ball-spin-fade-loader>div:nth-child(6){top:-17.05px;left:-17.05px;animation-delay:-.24s;-webkit-animation-delay:-.24s}.ball-spin-fade-loader>div:nth-child(7){top:0;left:-25px;animation-delay:-.12s;-webkit-animation-delay:-.12s}.ball-spin-fade-loader>div:nth-child(8){top:17.05px;left:-17.05px;animation-delay:0s;-webkit-animation-delay:0s}@-webkit-keyframes ball-spin-fade-loader{50%{opacity:.3;-webkit-transform:scale(.4);transform:scale(.4)}100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}}@keyframes ball-spin-fade-loader{50%{opacity:.3;-webkit-transform:scale(.4);transform:scale(.4)}100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}}		</style>
+
+		
+	<!-- This site is optimized with the Yoast SEO plugin v17.5 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Girls Group - HAAYA</title>
+	<link rel="canonical" href="./projects/girls-group/index.html" />
+	<meta property="og:locale" content="en_GB" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Girls Group - HAAYA" />
+	<meta property="og:description" content="The HAAYA girls group provides constructive activities and social contact for young girls between the ages of 12 and 19." />
+	<meta property="og:url" content="/projects/girls-group/index.html" />
+	<meta property="og:site_name" content="HAAYA" />
+	<meta property="article:modified_time" content="2019-09-26T10:26:21+00:00" />
+	<meta property="og:image" content="/wp-content/uploads/2019/09/sqthumb_girlsclub.jpg" />
+	<meta property="og:image:width" content="800" />
+	<meta property="og:image:height" content="800" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Estimated reading time" />
+	<meta name="twitter:data1" content="2 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"//haaya.com/#website","url":"./index.html","name":"HAAYA","description":"Supporting young people across West London","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"/index.html"},"query-input":"required name=search_term_string"}],"inLanguage":"en-GB"},{"@type":"ImageObject","@id":"/projects/girls-group/#primaryimage/index.html","inLanguage":"en-GB","url":"/wp-content/uploads/2019/09/sqthumb_girlsclub.jpg","contentUrl":"/wp-content/uploads/2019/09/sqthumb_girlsclub.jpg","width":800,"height":800,"caption":"Haaya Girls Club"},{"@type":"WebPage","@id":"/projects/girls-group/#webpage/index.html","url":"/projects/girls-group/index.html","name":"Girls Group - HAAYA","isPartOf":{"@id":"/#website/index.html"},"primaryImageOfPage":{"@id":"/projects/girls-group/#primaryimage/index.html"},"datePublished":"2019-09-24T13:25:21+00:00","dateModified":"2019-09-26T10:26:21+00:00","breadcrumb":{"@id":"/projects/girls-group/#breadcrumb/index.html"},"inLanguage":"en-GB","potentialAction":[{"@type":"ReadAction","target":["/projects/girls-group/index.html"]}]},{"@type":"BreadcrumbList","@id":"/projects/girls-group/#breadcrumb/index.html","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"./index.html"},{"@type":"ListItem","position":2,"name":"Projects","item":"/projects/index.html"},{"@type":"ListItem","position":3,"name":"Girls Group"}]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="HAAYA &raquo; Feed" href="./feed/index.html" />
+<link rel="alternate" type="application/rss+xml" title="HAAYA &raquo; Comments Feed" href="./comments/feed/index.html" />
+
+<link rel="shortcut icon" href="./wp-content/themes/jupiter/assets/images/favicon.png"  />
+<script type="text/javascript">window.abb = {};php = {};window.PHP = {};PHP.ajax = "/wp-admin/admin-ajax.php";PHP.wp_p_id = "15";var mk_header_parallax, mk_banner_parallax, mk_page_parallax, mk_footer_parallax, mk_body_parallax;var mk_images_dir = "/wp-content/themes/jupiter/assets/images/index.html",mk_theme_js_path = "/wp-content/themes/jupiter/assets/js/index.html",mk_theme_dir = "/wp-content/themes/jupiter/index.html",mk_captcha_placeholder = "Enter Captcha",mk_captcha_invalid_txt = "Invalid. Try again.",mk_captcha_correct_txt = "Captcha correct.",mk_responsive_nav_width = 1140,mk_vertical_header_back = "Back",mk_vertical_header_anim = "1",mk_check_rtl = true,mk_grid_width = 1140,mk_ajax_search_option = "disable",mk_preloader_bg_color = "#fff",mk_accent_color = "#f97352",mk_go_to_top =  "true",mk_smooth_scroll =  "true",mk_preloader_bar_color = "#f97352",mk_preloader_logo = "";var mk_header_parallax = false,mk_banner_parallax = false,mk_footer_parallax = false,mk_body_parallax = false,mk_no_more_posts = "No More Posts",mk_typekit_id   = "",mk_google_fonts = ["Lato:100italic,200italic,300italic,400italic,500italic,600italic,700italic,800italic,900italic,100,200,300,400,500,600,700,800,900"],mk_global_lazyload = true;</script><link rel='stylesheet' id='wp-block-library-css'  href='./wp-includes/css/dist/block-library/style.min.css' type='text/css' media='all' />
+<style id='wp-block-library-theme-inline-css' type='text/css'>
+#start-resizable-editor-section{display:none}.wp-block-audio figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-audio figcaption{color:hsla(0,0%,100%,.65)}.wp-block-code{font-family:Menlo,Consolas,monaco,monospace;color:#1e1e1e;padding:.8em 1em;border:1px solid #ddd;border-radius:4px}.wp-block-embed figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-embed figcaption{color:hsla(0,0%,100%,.65)}.blocks-gallery-caption{color:#555;font-size:13px;text-align:center}.is-dark-theme .blocks-gallery-caption{color:hsla(0,0%,100%,.65)}.wp-block-image figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-image figcaption{color:hsla(0,0%,100%,.65)}.wp-block-pullquote{border-top:4px solid;border-bottom:4px solid;margin-bottom:1.75em;color:currentColor}.wp-block-pullquote__citation,.wp-block-pullquote cite,.wp-block-pullquote footer{color:currentColor;text-transform:uppercase;font-size:.8125em;font-style:normal}.wp-block-quote{border-left:.25em solid;margin:0 0 1.75em;padding-left:1em}.wp-block-quote cite,.wp-block-quote footer{color:currentColor;font-size:.8125em;position:relative;font-style:normal}.wp-block-quote.has-text-align-right{border-left:none;border-right:.25em solid;padding-left:0;padding-right:1em}.wp-block-quote.has-text-align-center{border:none;padding-left:0}.wp-block-quote.is-large,.wp-block-quote.is-style-large{border:none}.wp-block-search .wp-block-search__label{font-weight:700}.wp-block-group.has-background{padding:1.25em 2.375em;margin-top:0;margin-bottom:0}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto;opacity:.4}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-separator.has-background:not(.is-style-dots){border-bottom:none;height:1px}.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots){height:2px}.wp-block-table thead{border-bottom:3px solid}.wp-block-table tfoot{border-top:3px solid}.wp-block-table td,.wp-block-table th{padding:.5em;border:1px solid;word-break:normal}.wp-block-table figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-table figcaption{color:hsla(0,0%,100%,.65)}.wp-block-video figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-video figcaption{color:hsla(0,0%,100%,.65)}.wp-block-template-part.has-background{padding:1.25em 2.375em;margin-top:0;margin-bottom:0}#end-resizable-editor-section{display:none}
+</style>
+<link rel='stylesheet' id='mcp-css-css'  href='./wp-content/plugins/maha-creative-posts/css/mcp.css' type='text/css' media='all' />
+<link rel='stylesheet' id='msn-css-css'  href='./wp-content/plugins/maha-simple-notice/css/msn.css' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='./wp-content/plugins/revslider/public/assets/css/settings.css' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link rel='stylesheet' id='theme-styles-css'  href='./wp-content/themes/jupiter/assets/stylesheet/min/full-styles.6.4.0.css' type='text/css' media='all' />
+<style id='theme-styles-inline-css' type='text/css'>
+body { background-color:#fff; } .hb-custom-header #mk-page-introduce, .mk-header { background-color:#f7f7f7;background-size:cover;-webkit-background-size:cover;-moz-background-size:cover; } .hb-custom-header > div, .mk-header-bg { background-color:#fff; } .mk-classic-nav-bg { background-color:#fff; } .master-holder-bg { background-color:#fff; } #mk-footer { background-color:#663399; } #mk-boxed-layout { -webkit-box-shadow:0 0 px rgba(0, 0, 0, ); -moz-box-shadow:0 0 px rgba(0, 0, 0, ); box-shadow:0 0 px rgba(0, 0, 0, ); } .mk-news-tab .mk-tabs-tabs .is-active a, .mk-fancy-title.pattern-style span, .mk-fancy-title.pattern-style.color-gradient span:after, .page-bg-color { background-color:#fff; } .page-title { font-size:20px; color:#4d4d4d; text-transform:uppercase; font-weight:400; letter-spacing:2px; } .page-subtitle { font-size:14px; line-height:100%; color:#a3a3a3; font-size:14px; text-transform:none; } .mk-header { border-bottom:1px solid #ededed; } .header-style-1 .mk-header-padding-wrapper, .header-style-2 .mk-header-padding-wrapper, .header-style-3 .mk-header-padding-wrapper { padding-top:121px; } .mk-process-steps[max-width~="950px"] ul::before { display:none !important; } .mk-process-steps[max-width~="950px"] li { margin-bottom:30px !important; width:100% !important; text-align:center; } .mk-event-countdown-ul[max-width~="750px"] li { width:90%; display:block; margin:0 auto 15px; } .compose-mode .vc_element-name .vc_btn-content { height:auto !important; } body { font-family:Lato } @font-face { font-family:'star'; src:url("./wp-content/themes/jupiter/assets/stylesheet/fonts/star/font.eot"); src:url("./wp-content/themes/jupiter/assets/stylesheet/fonts/star/font.eot") format('embedded-opentype'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/star/font.woff") format('woff'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/star/font.ttf") format('truetype'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/star/font.svg#star") format('svg'); font-weight:normal; font-style:normal; } @font-face { font-family:'WooCommerce'; src:url("./wp-content/themes/jupiter/assets/stylesheet/fonts/woocommerce/font.eot"); src:url("./wp-content/themes/jupiter/assets/stylesheet/fonts/woocommerce/font.eot") format('embedded-opentype'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/woocommerce/font.woff") format('woff'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/woocommerce/font.ttf") format('truetype'), url("./wp-content/themes/jupiter/assets/stylesheet/fonts/woocommerce/font.svg#WooCommerce") format('svg'); font-weight:normal; font-style:normal; }
+</style>
+<link rel='stylesheet' id='mkhb-render-css'  href='./wp-content/themes/jupiter/header-builder/includes/assets/css/mkhb-render.css' type='text/css' media='all' />
+<link rel='stylesheet' id='mkhb-row-css'  href='./wp-content/themes/jupiter/header-builder/includes/assets/css/mkhb-row.css' type='text/css' media='all' />
+<link rel='stylesheet' id='mkhb-column-css'  href='./wp-content/themes/jupiter/header-builder/includes/assets/css/mkhb-column.css' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<link rel='stylesheet' id='vc_lte_ie9-css'  href='./wp-content/plugins/js_composer_theme/assets/css/vc_lte_ie9.min.css' type='text/css' media='screen' />
+<![endif]-->
+<link rel='stylesheet' id='js_composer_front-css'  href='./wp-content/plugins/js_composer_theme/assets/css/js_composer.min.css' type='text/css' media='all' />
+<style id='js_composer_front-inline-css' type='text/css'>
+.vc_custom_1569411865860{margin-bottom: 0px !important;}
+</style>
+<link rel='stylesheet' id='theme-options-css'  href='./wp-content/uploads/mk_assets/theme-options-production-1706621250.css' type='text/css' media='all' />
+<link rel='stylesheet' id='jupiter-donut-shortcodes-css'  href='./wp-content/plugins/jupiter-donut/assets/css/shortcodes-styles.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='mk-style-css'  href='./wp-content/themes/jupiter-child/style.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cmplz-cookie-css'  href='./wp-content/plugins/complianz-gdpr/assets/css/cookieconsent.min.css' type='text/css' media='all' />
+<script type='text/javascript' src='./wp-content/themes/jupiter/assets/js/plugins/wp-enqueue/min/webfontloader.js' id='mk-webfontloader-js'></script>
+<script type='text/javascript' id='mk-webfontloader-js-after'>
+WebFontConfig = {
+	timeout: 2000
+}
+
+if ( mk_typekit_id.length > 0 ) {
+	WebFontConfig.typekit = {
+		id: mk_typekit_id
+	}
+}
+
+if ( mk_google_fonts.length > 0 ) {
+	WebFontConfig.google = {
+		families:  mk_google_fonts
+	}
+}
+
+if ( (mk_google_fonts.length > 0 || mk_typekit_id.length > 0) && navigator.userAgent.indexOf("Speed Insights") == -1) {
+	WebFont.load( WebFontConfig );
+}
+		
+</script>
+<script type='text/javascript' src='./wp-content/plugins/maha-creative-posts/js/mcp.js' id='mcp-js-js'></script>
+<script type='text/javascript' src='./wp-includes/js/jquery/jquery.min.js' id='jquery-core-js'></script>
+<script type='text/javascript' src='./wp-includes/js/jquery/jquery-migrate.min.js' id='jquery-migrate-js'></script>
+<script type='text/javascript' src='./wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js' id='tp-tools-js'></script>
+<script type='text/javascript' src='./wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js' id='revmin-js'></script>
+<link rel="./index.html" href="./wp-json/index.html" /><link rel="alternate" type="application/json" href="./wp-json/wp/v2/pages/15/index.html" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="./xmlrpc.php" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="./wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.8.9" />
+<link rel='shortlink' href='./index.html' />
+<link rel="alternate" type="application/json+oembed" href="./wp-json/oembed/1.0/embed" />
+<link rel="alternate" type="text/xml+oembed" href="./wp-json/oembed/1.0/embed" />
+<meta itemprop="author" content="mduk" /><meta itemprop="datePublished" content="24th September 2019" /><meta itemprop="dateModified" content="26th September 2019" /><meta itemprop="publisher" content="HAAYA" /><script> var isTest = false; </script><style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<meta name="generator" content="Powered by Slider Revolution 5.4.8.3 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<link rel="icon" href="./wp-content/uploads/2020/12/cropped-haaya-logo-colour-small-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="./wp-content/uploads/2020/12/cropped-haaya-logo-colour-small-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="./wp-content/uploads/2020/12/cropped-haaya-logo-colour-small-180x180.jpg" />
+<meta name="msapplication-TileImage" content="/wp-content/uploads/2020/12/cropped-haaya-logo-colour-small-270x270.jpg" />
+<script type="text/javascript">function setREVStartSize(e){									
+						try{ e.c=jQuery(e.c);var i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;
+							if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})					
+						}catch(d){console.log("Failure at Presize of Slider:"+d)}						
+					};</script>
+<meta name="generator" content="Jupiter Child Theme " /><noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>	</head>
+
+<body data-rsssl=1 data-cmplz=1 class="page-template-default page page-id-15 page-child parent-pageid-11 wpb-js-composer js-comp-ver-6.0.3 vc_responsive" itemscope="itemscope" itemtype="/WebPage/index.html"  data-adminbar="">
+
+	
+	
+	<!-- Target for scroll anchors to achieve native browser bahaviour + possible enhancements like smooth scrolling -->
+	<div id="top-of-page"></div>
+
+		<div id="mk-boxed-layout">
+
+			<div id="mk-theme-container" >
+
+				 
+    <header data-height='120'
+                data-sticky-height='55'
+                data-responsive-height='90'
+                data-transparent-skin=''
+                data-header-style='1'
+                data-sticky-style='fixed'
+                data-sticky-offset='header' id="mk-header-1" class="mk-header header-style-1 header-align-left  toolbar-false menu-hover-2 sticky-style-fixed mk-background-stretch boxed-header " role="banner" itemscope="itemscope" itemtype="/WPHeader/index.html" >
+                    <div class="mk-header-holder">
+                                <div class="mk-header-inner add-header-height">
+
+                    <div class="mk-header-bg "></div>
+
+                    
+                                                <div class="mk-grid header-grid">
+                    
+                            <div class="mk-header-nav-container one-row-style menu-hover-style-2" role="navigation" itemscope="itemscope" itemtype="/SiteNavigationElement/index.html" >
+                                <nav class="mk-main-navigation js-main-nav"><ul id="menu-main-menu" class="main-navigation-ul"><li id="menu-item-75" class="menu-item menu-item-type-post_type menu-item-object-page no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./about-hayya/index.html">About Haaya</a></li>
+<li id="menu-item-78" class="menu-item menu-item-type-post_type menu-item-object-page no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./news-and-events/index.html">News</a></li>
+<li id="menu-item-399" class="menu-item menu-item-type-post_type menu-item-object-page has-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./topics/index.html">Topics</a></li>
+<li id="menu-item-212" class="menu-item menu-item-type-post_type menu-item-object-page no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./latest-events/index.html">Events</a></li>
+<li id="menu-item-79" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./projects/index.html">Projects</a>
+<ul style="" class="sub-menu ">
+	<li id="menu-item-80" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/boys-club/index.html">Boys Club</a></li>
+	<li id="menu-item-81" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/dads-and-lads-club/index.html">Dad&#8217;s and Lad&#8217;s Club</a></li>
+	<li id="menu-item-82" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/football-training/index.html">Football Training</a></li>
+	<li id="menu-item-83" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-15 current_page_item"><a class="menu-item-link js-smooth-scroll"  href="./projects/girls-group/index.html">Girls Group</a></li>
+	<li id="menu-item-84" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/lead-the-way/index.html">Lead the Way</a></li>
+	<li id="menu-item-85" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/mothers-and-todlers-group/index.html">Mothers and Todlers Group</a></li>
+	<li id="menu-item-86" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/my-voice/index.html">My Voice</a></li>
+	<li id="menu-item-87" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/saturday-school/index.html">Saturday School</a></li>
+	<li id="menu-item-88" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/want-to-start-your-own-business/index.html">Start Your Own Business ?</a></li>
+</ul>
+</li>
+<li id="menu-item-77" class="menu-item menu-item-type-post_type menu-item-object-page no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./need-advice/index.html">Need Advice?</a></li>
+<li id="menu-item-76" class="menu-item menu-item-type-post_type menu-item-object-page no-mega-menu"><a class="menu-item-link js-smooth-scroll"  href="./contact-us/index.html">Contact Us</a></li>
+</ul></nav>                            </div>
+                            
+<div class="mk-nav-responsive-link">
+    <div class="mk-css-icon-menu">
+        <div class="mk-css-icon-menu-line-1"></div>
+        <div class="mk-css-icon-menu-line-2"></div>
+        <div class="mk-css-icon-menu-line-3"></div>
+    </div>
+</div>	<div class=" header-logo fit-logo-img add-header-height  ">
+		<a href="./index.html" title="HAAYA">
+
+			<img class="mk-desktop-logo dark-logo "
+				title="Supporting young people across West London"
+				alt="Supporting young people across West London"
+				src="./wp-content/uploads/2019/09/logo.jpg" />
+
+			
+			
+					</a>
+	</div>
+
+                                            </div>
+                    
+                    <div class="mk-header-right">
+                                            </div>
+
+                </div>
+                
+<div class="mk-responsive-wrap">
+
+	<nav class="menu-main-menu-container"><ul id="menu-main-menu-1" class="mk-responsive-nav"><li id="responsive-menu-item-75" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./about-hayya/index.html">About Haaya</a></li>
+<li id="responsive-menu-item-78" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./news-and-events/index.html">News</a></li>
+<li id="responsive-menu-item-399" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./topics/index.html">Topics</a></li>
+<li id="responsive-menu-item-212" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./latest-events/index.html">Events</a></li>
+<li id="responsive-menu-item-79" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children"><a class="menu-item-link js-smooth-scroll"  href="./projects/index.html">Projects</a><span class="mk-nav-arrow mk-nav-sub-closed"><svg  class="mk-svg-icon" data-name="mk-moon-arrow-down" data-cacheid="icon-65d70076560b3" style=" height:16px; width: 16px; "  xmlns="/2000/svg/index.html" viewBox="0 0 512 512"><path d="M512 192l-96-96-160 160-160-160-96 96 256 255.999z"/></svg></span>
+<ul class="sub-menu ">
+	<li id="responsive-menu-item-80" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/boys-club/index.html">Boys Club</a></li>
+	<li id="responsive-menu-item-81" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/dads-and-lads-club/index.html">Dad&#8217;s and Lad&#8217;s Club</a></li>
+	<li id="responsive-menu-item-82" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/football-training/index.html">Football Training</a></li>
+	<li id="responsive-menu-item-83" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-15 current_page_item"><a class="menu-item-link js-smooth-scroll"  href="./projects/girls-group/index.html">Girls Group</a></li>
+	<li id="responsive-menu-item-84" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/lead-the-way/index.html">Lead the Way</a></li>
+	<li id="responsive-menu-item-85" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/mothers-and-todlers-group/index.html">Mothers and Todlers Group</a></li>
+	<li id="responsive-menu-item-86" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/my-voice/index.html">My Voice</a></li>
+	<li id="responsive-menu-item-87" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/saturday-school/index.html">Saturday School</a></li>
+	<li id="responsive-menu-item-88" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./projects/want-to-start-your-own-business/index.html">Start Your Own Business ?</a></li>
+</ul>
+</li>
+<li id="responsive-menu-item-77" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./need-advice/index.html">Need Advice?</a></li>
+<li id="responsive-menu-item-76" class="menu-item menu-item-type-post_type menu-item-object-page"><a class="menu-item-link js-smooth-scroll"  href="./contact-us/index.html">Contact Us</a></li>
+</ul></nav>
+		
+
+</div>
+        
+            </div>
+        
+        <div class="mk-header-padding-wrapper"></div>
+ 
+        <section id="mk-page-introduce" class="intro-left"><div class="mk-grid"><h1 class="page-title ">Girls Group</h1><div class="clearboth"></div></div></section>        
+    </header>
+
+		<div id="theme-page" class="master-holder  clearfix" itemscope="itemscope" itemtype="/Blog/index.html" >
+			<div class="master-holder-bg-holder">
+				<div id="theme-page-bg" class="master-holder-bg js-el"  ></div>
+			</div>
+			<div class="mk-main-wrapper-holder">
+				<div id="mk-page-id-15" class="theme-page-wrapper mk-main-wrapper mk-grid right-layout false">
+					<div class="theme-content false" itemprop="mainEntityOfPage">
+							
+<div  data-mk-stretch-content="true" class="wpb_row vc_row vc_row-fluid jupiter-donut- mk-fullwidth-false  attched-false     js-master-row  mk-grid">
+				
+<div class="vc_col-sm-12 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+		<div class=" vc_custom_1569411865860">
+
+<div id="text-block-3" class="mk-text-block  jupiter-donut- ">
+
+	
+	<h6>Would you like the opportunity for personal development, acquiring new skills, meeting new people, raising your self esteem and gaining more confidence to participate in helping your community?</h6>
+<p>The HAAYA girls group provides constructive activities and social contact for young girls between the ages of 11 and 19. We also work towards promoting equal opportunities and breaking down barriers that prevent our young girls from progressing in all aspects of life. Most importantly, we support young women towards social fulfillment and to integrate into society without making them feel they need to compromise their own identity. The girls club activities include:</p>
+<h2>Tuesday Youth Club @ Hounslow Youth Centre</h2>
+<p>Our girls club is currently being held every Tuesday between 5.00pm-7.00pm at Hounslow Youth Centre, Kingsley Road, Hounslow TW3 1NX<br />
+Workshops</p>
+<p>Cooking workshops stereotypical we know…but some of us like doing it! The aim of this workshop was to teach young people various culinary skills, along with valuable lessons about nutritional value of food, hygiene and preparation as well as health and safety.</p>
+<p>Arts &amp; Crafts workshop, some of the activities that are held consist of jewelary making, mosaic tiling, henna art, glass painting and much more.<br />
+Accredited Activities</p>
+<p>A group of young girls went to Slough Ice arena to pursue the SkateUK course which consists of ten levels, they all achieved Level 1 Skate UK qualification. The course lasted for two days and the girls successfully completed the first level and received a certificate. The demand for ice skating increased significantly after first being provided in 2005, since then, HAAYA has provided young people with more courses throughout 2006 onwards. We hope to continue providing accredited activities for our young people.<br />
+Other Activities</p>
+<p>Due to the success of the girls club and increasing demand we are offering more club based and off-site activities, such as: self defence course, go-carting, jewellery making, horse riding, ice skating, ceramic pot decorating, baking, residential trips, water sports, hair and beauty and much more.</p>
+<p>Recreational trips, allow young people to create a safe space where they can simply enjoy themselves and have a good relaxing time with their friends away from school and homework. We feel that occasional trips like this re-charge their batteries and give them fresh energy to dedicate to their studies.</p>
+<blockquote><p>
+<strong>For further information please call: 020 8569 6350 or email: <a href="mailto:info@haaya.com">info@haaya.com</a></strong>
+</p></blockquote>
+
+	<div class="clearboth"></div>
+</div>
+
+	</div>
+</div>
+	</div>
+
+		<div class="clearboth"></div>
+									<div class="clearboth"></div>
+											</div>
+					<aside id="mk-sidebar" class="mk-builtin" role="complementary" itemscope="itemscope" itemtype="/WPSideBar/index.html" >
+	<div class="sidebar-wrapper">
+	<section id="nav_menu-2" class="widget widget_nav_menu"><div class="menu-projects-container"><ul id="menu-projects" class="menu">
+<li id="menu-item-132" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-132"><a href="./projects/boys-club/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Boys Club</a></li>
+<li id="menu-item-133" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-133"><a href="./projects/dads-and-lads-club/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Dad’s and Lad’s Club</a></li>
+<li id="menu-item-134" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-134"><a href="./projects/football-training/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Football Training</a></li>
+<li id="menu-item-135" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-15 current_page_item menu-item-135"><a href="./projects/girls-group/index.html" aria-current="page"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Girls Group</a></li>
+<li id="menu-item-136" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136"><a href="./projects/lead-the-way/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Lead the Way</a></li>
+<li id="menu-item-137" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137"><a href="./projects/mothers-and-todlers-group/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Mothers and Todlers Group</a></li>
+<li id="menu-item-138" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-138"><a href="./projects/my-voice/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>My Voice</a></li>
+<li id="menu-item-139" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-139"><a href="./projects/saturday-school/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Saturday School</a></li>
+<li id="menu-item-140" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-140"><a href="./projects/want-to-start-your-own-business/index.html"><svg class="mk-svg-icon" data-name="mk-icon-angle-right" data-cacheid="icon-65d700765c7f4" style=" height:14px; width: 5px; " xmlns="/2000/svg/index.html" viewbox="0 0 640 1792"><path d="M595 960q0 13-10 23l-466 466q-10 10-23 10t-23-10l-50-50q-10-10-10-23t10-23l393-393-393-393q-10-10-10-23t10-23l50-50q10-10 23-10t23 10l466 466q10 10 10 23z"></path></svg>Start Your Own Business ?</a></li>
+</ul></div></section><section id="text-4" class="widget widget_text">			<div class="textwidget"><div  data-mk-stretch-content="true" class="wpb_row vc_row vc_row-fluid jupiter-donut- mk-fullwidth-false  attched-false     js-master-row  mk-grid">
+<div class="vc_col-sm-12 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+<div  class="wpb_single_image wpb_content_element vc_align_center  vc_custom_1569506132044">
+<figure class="wpb_wrapper vc_figure">
+<div class="vc_single_image-wrapper   vc_box_border_grey"><img width="700" height="900" src="./wp-content/uploads/2019/09/banner.jpg" class="vc_single_image-img attachment-full" alt="" loading="lazy" srcset="/wp-content/uploads/2019/09/banner.jpg 700w, /wp-content/uploads/2019/09/banner-233x300.jpg 233w" sizes="(max-width: 700px) 100vw, 700px" itemprop="image" /></div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+		</section>	</div>
+</aside>
+					<div class="clearboth"></div>
+				</div>
+			</div>
+					</div>
+
+
+<section id="mk-footer-unfold-spacer"></section>
+
+<section id="mk-footer" class="" role="contentinfo" itemscope="itemscope" itemtype="/WPFooter/index.html" >
+		<div class="footer-wrapper fullwidth-footer">
+		<div class="mk-padding-wrapper">
+					<div class=""><section id="text-2" class="widget widget_text">			<div class="textwidget"><div  data-mk-full-width="true" data-mk-full-width-init="false" class="wpb_row vc_row vc_row-fluid jupiter-donut- mk-fullwidth-true  attched-false     js-master-row ">
+<div class="mk-grid">
+<div class="vc_col-sm-3 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+<div  class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-footer-col1-container">
+<ul id="menu-footer-col1" class="menu">
+<li id="menu-item-418" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-418"><a href="./about-hayya/index.html">About Haaya</a></li>
+<li id="menu-item-419" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-419"><a href="./news/index.html">News</a></li>
+<li id="menu-item-421" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-421"><a href="./topics/index.html">Topics</a></li>
+<li id="menu-item-420" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-420"><a href="./latest-events/index.html">Latest Events</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="vc_col-sm-3 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+<div  class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-footer_col2-container">
+<ul id="menu-footer_col2" class="menu">
+<li id="menu-item-422" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-422"><a href="./projects/index.html">Projects</a></li>
+<li id="menu-item-423" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-423"><a href="./need-advice/index.html">Need Advice?</a></li>
+<li id="menu-item-425" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-425"><a href="./resources/index.html">Resources</a></li>
+<li id="menu-item-424" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-424"><a href="./the-team/index.html">The Team</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="vc_col-sm-3 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+<div  class="vc_wp_custommenu wpb_content_element">
+<div class="widget widget_nav_menu">
+<div class="menu-footer-col3-container">
+<ul id="menu-footer-col3" class="menu">
+<li id="menu-item-429" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-429"><a href="./contact-us/index.html">Contact Us</a></li>
+<li id="menu-item-426" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-426"><a href="./resources/index.html">Resources</a></li>
+<li id="menu-item-427" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-427"><a href="./supporters/index.html">Supporters</a></li>
+<li id="menu-item-428" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-428"><a href="./publications/index.html">Publications</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="vc_col-sm-3 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+	</div>
+</p>
+</div>
+</div>
+<div class="vc_row-full-width vc_clearfix"></div>
+<div  data-mk-full-width="true" data-mk-full-width-init="false" class="wpb_row vc_row vc_row-fluid jupiter-donut- mk-fullwidth-true  attched-false     js-master-row ">
+<div class="mk-grid">
+<div class="vc_col-sm-12 wpb_column column_container  jupiter-donut- _ jupiter-donut-height-full">
+<div class=" vc_custom_1635865164406">
+<div id="text-block-10" class="mk-text-block  jupiter-donut- ">
+<p><strong>Haaya Centre, 41A Ivy Road, Hounslow TW3 2DH</strong></p>
+<p><small><span class="maha-add-date">&copy; HAAYA 2024</span> | <a href="./cookie-policy-uk/index.html">Cookie Policy</a> | Reg Charity No: 1091121</small></p>
+<div class="clearboth"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="vc_row-full-width vc_clearfix"></div>
+</div>
+		</section></div>
+				<div class="clearboth"></div>
+		</div>
+	</div>
+		</section>
+</div>
+</div>
+
+<div class="bottom-corner-btns js-bottom-corner-btns">
+
+<a href="#top-of-page" class="mk-go-top  js-smooth-scroll js-bottom-corner-btn js-bottom-corner-btn--back">
+	<svg  class="mk-svg-icon" data-name="mk-icon-chevron-up" data-cacheid="icon-65d7007665abf" style=" height:16px; width: 16px; "  xmlns="/2000/svg/index.html" viewBox="0 0 1792 1792"><path d="M1683 1331l-166 165q-19 19-45 19t-45-19l-531-531-531 531q-19 19-45 19t-45-19l-166-165q-19-19-19-45.5t19-45.5l742-741q19-19 45-19t45 19l742 741q19 19 19 45.5t-19 45.5z"/></svg></a>
+</div>
+
+
+
+
+	<style type='text/css'></style><style id="mk-shortcode-static-styles" type="text/css"> #text-block-3 { margin-bottom:0px; text-align:left; }       #text-block-10 { margin-bottom:0px; text-align:left; }</style><script type="text/javascript">
+    php = {
+        hasAdminbar: false,
+        json: (null != null) ? null : "",
+        jsPath: '/wp-content/themes/jupiter/assets/js/index.html'
+      };
+    </script><script type='text/javascript' src='./wp-content/themes/jupiter/assets/js/min/full-scripts.6.4.0.js' id='theme-scripts-js'></script>
+<script type='text/javascript' src='./wp-content/themes/jupiter/header-builder/includes/assets/js/mkhb-render.js' id='mkhb-render-js'></script>
+<script type='text/javascript' src='./wp-content/themes/jupiter/header-builder/includes/assets/js/mkhb-column.js' id='mkhb-column-js'></script>
+<script type='text/javascript' id='jupiter-donut-shortcodes-js-extra'>
+/* <![CDATA[ */
+var jupiterDonutVars = {"themeDir":"https:\/\/haaya.com\/wp-content\/themes\/jupiter","assetsUrl":"https:\/\/haaya.com\/wp-content\/plugins\/jupiter-donut\/assets","gridWidth":"1140","ajaxUrl":"https:\/\/haaya.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='./wp-content/plugins/jupiter-donut/assets/js/shortcodes-scripts.min.js' id='jupiter-donut-shortcodes-js'></script>
+<script type='text/javascript' src='./wp-content/plugins/complianz-gdpr/assets/js/cookieconsent.min.js' id='cmplz-cookie-js'></script>
+<script type='text/javascript' id='cmplz-cookie-config-js-extra'>
+/* <![CDATA[ */
+var complianz = {"static":"","is_multisite_root":"","set_cookies":[],"block_ajax_content":"","banner_version":"8","version":"5.5.1","a_b_testing":"","do_not_track":"","consenttype":"optinstats","region":"uk","geoip":"","categories":"<div class=\"cmplz-categories-wrap\"><label for=\"cmplz_functional\"><div class=\"cmplz-slider-checkbox\"><input id=\"cmplz_functional\" style=\"color:#191e23\" tabindex=\"0\" data-category=\"cmplz_functional\" class=\"cmplz-consent-checkbox cmplz-slider-checkbox cmplz_functional\" checked disabled size=\"40\" type=\"checkbox\" value=\"1\" \/><span class=\"cmplz-slider cmplz-round \" ><\/span><\/div><span class=\"cc-category\" style=\"color:#191e23\">Functional<\/span><\/label><\/div><div class=\"cmplz-categories-wrap\"><label for=\"cmplz_marketing\"><div class=\"cmplz-slider-checkbox\"><input id=\"cmplz_marketing\" style=\"color:#191e23\" tabindex=\"0\" data-category=\"cmplz_marketing\" class=\"cmplz-consent-checkbox cmplz-slider-checkbox cmplz_marketing\"   size=\"40\" type=\"checkbox\" value=\"1\" \/><span class=\"cmplz-slider cmplz-round \" ><\/span><\/div><span class=\"cc-category\" style=\"color:#191e23\">Marketing<\/span><\/label><\/div><style>\t\t\t\t\t.cmplz-slider-checkbox input:checked + .cmplz-slider {\t\t\t\t\t\tbackground-color: #222222\t\t\t\t\t}\t\t\t\t\t.cmplz-slider-checkbox input:focus + .cmplz-slider {\t\t\t\t\t\tbox-shadow: 0 0 1px #222222;\t\t\t\t\t}\t\t\t\t\t.cmplz-slider-checkbox .cmplz-slider:before {\t\t\t\t\t\tbackground-color: #ffffff;\t\t\t\t\t}.cmplz-slider-checkbox .cmplz-slider-na:before {\t\t\t\t\t\tcolor:#ffffff;\t\t\t\t\t}\t\t\t\t\t.cmplz-slider-checkbox .cmplz-slider {\t\t\t\t\t    background-color: #F56E28;\t\t\t\t\t}\t\t\t\t\t<\/style><style>#cc-window.cc-window .cmplz-categories-wrap .cc-check svg {stroke: #191e23}<\/style>","position":"bottom-right","title":"bottom-right minimal","theme":"minimal","checkbox_style":"slider","use_categories":"hidden","use_categories_optinstats":"no","header":"","accept":"Accept","revoke":"Manage consent","dismiss":"Dismiss","dismiss_timeout":"10","use_custom_cookie_css":"","custom_css":".cc-window  \n\n \n\n \n\n \n\n \n\n\n\n#cmplz-consent-ui, #cmplz-post-consent-ui {} \n\n#cmplz-consent-ui .cmplz-consent-message {} \n\n#cmplz-consent-ui button, #cmplz-post-consent-ui button {}","readmore_optin":"Cookie Policy","readmore_impressum":"Impressum","accept_informational":"Accept","message_optout":"We use cookies to optimise our website and our service.","message_optin":"We use cookies to optimise our website and our service.","readmore_optout":"Cookie Policy","readmore_optout_dnsmpi":"Do Not Sell My Personal Information","hide_revoke":"","disable_cookiebanner":"","banner_width":"476","soft_cookiewall":"","type":"opt-in","layout":"basic","dismiss_on_scroll":"","dismiss_on_timeout":"","cookie_expiry":"365","nonce":"20aabc8a63","url":"https:\/\/haaya.com\/wp-json\/complianz\/v1\/?lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"16","cookie_path":"\/","tcf_active":"","colorpalette_background_color":"#f9f9f9","colorpalette_background_border":"#f9f9f9","colorpalette_text_color":"#191e23","colorpalette_text_hyperlink_color":"#191e23","colorpalette_toggles_background":"#222222","colorpalette_toggles_bullet":"#ffffff","colorpalette_toggles_inactive":"#F56E28","colorpalette_border_radius":"0px 0px 0px 0px","border_width":"1px 1px 1px 1px","colorpalette_button_accept_background":"#222222","colorpalette_button_accept_border":"#222222","colorpalette_button_accept_text":"#ffffff","colorpalette_button_deny_background":"#f1f1f1","colorpalette_button_deny_border":"#f1f1f1","colorpalette_button_deny_text":"#222222","colorpalette_button_settings_background":"#f1f1f1","colorpalette_button_settings_border":"#222222","colorpalette_button_settings_text":"#222222","buttons_border_radius":"5px 5px 5px 5px","box_shadow":"","animation":"none","animation_fade":"","animation_slide":"","view_preferences":"Preferences","save_preferences":"Save preferences","accept_all":"Accept all","readmore_url":{"uk":"https:\/\/haaya.com\/cookie-policy-uk\/"},"privacy_link":{"uk":""},"placeholdertext":"Click to accept marketing cookies and enable this content"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='./wp-content/plugins/complianz-gdpr/assets/js/complianz.min.js' id='cmplz-cookie-config-js'></script>
+<script type='text/javascript' src='./wp-includes/js/wp-embed.min.js' id='wp-embed-js'></script>
+<script type='text/javascript' src='./wp-content/plugins/js_composer_theme/assets/js/dist/js_composer_front.min.js' id='wpb_composer_front_js-js'></script>
+<!-- Statistics script Complianz GDPR/CCPA -->
+					<script type="text/javascript" class="cmplz-stats cmplz-native"></script><script type="text/javascript">	window.get = {};	window.get.captcha = function(enteredCaptcha) {
+                  return jQuery.get(ajaxurl, { action : "mk_validate_captcha_input", captcha: enteredCaptcha });
+              	};</script>
+	</body>
+</html>

@@ -1,0 +1,281 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="/1999/xhtml/index.html">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Haaya / News / Row Row Row Your Boat... for Charity</title>
+<link rel="stylesheet" href="css/960.css" />  
+<link rel="stylesheet" href="css/haaya.css" /> 
+<link rel="stylesheet" href="./videoboxcss/videobox.css" type="text/css" media="screen" />
+  
+
+
+<!-- dropdown -->
+<script type="text/javascript" src="./js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery.cycle.all.js"></script> 
+
+<script type="text/javascript"> 
+//no conflict jquery 
+var $j = jQuery.noConflict(); 
+
+$j(document).ready(function() {
+
+	$j('.eventslideholder').cycle({
+		fx: 'scrollUp', // choose your transition type, ex: fade, scrollUp, shuffle, etc...
+		speed:  2000,
+		timeout:  3000,
+		pause:  1
+	});
+	
+});
+
+$j(document).ready(function() {
+$j("ul.topnav2 > li a:first-child").mouseover(function() {
+$j(this).parent().find("ul.subnav2").slideDown('fast').show();
+$j(this).parent().hover(function() {
+}, function() {
+$j(this).parent().find("ul.subnav2").slideUp('slow');
+});
+}).hover(function() {
+$j(this).addClass("subhover");
+}, function() {
+$j(this).removeClass("subhover");
+});
+});
+</script>
+
+
+<!--gallery --> 
+<script type="text/javascript" src="./js/jquery.lightbox-0.5.min.js"></script>
+<link rel="stylesheet" type="text/css" href="./js/jquery.lightbox-0.5.css" media="screen" />
+<script type="text/javascript">
+        jQuery(document).ready(function(){
+            jQuery('a.lightbox').lightBox();
+        });
+    </script>
+
+<!--validate -->    
+<script src="./js/jquery.validate.pack.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+
+
+
+
+$j(document).ready(function(){
+
+$j.validator.addMethod("telephone", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Phone must contain only numbers, + and -.");
+$j.validator.addMethod("mobile", function(value, element) {
+        return this.optional(element) || /^[0-9\-\+]+$/i.test(value);
+    }, "Mobile must contain only numbers, + and -.");
+
+
+	$j("#form").validate({ 
+
+rules: { 
+
+realname: {
+required: true,
+minlength: 5
+     },
+
+email: {
+required: true, 
+email: true 
+},
+
+adult_email: {
+email: true 
+},
+
+message: {
+required: true
+
+}
+
+	
+}	
+});
+});
+
+
+</script>
+
+<!-- videobox note need swfobject --> 
+<script type="text/javascript" src="./js/mootools.js"></script> 
+<script type="text/javascript" src="js/swfobject.js"></script> 
+<script type="text/javascript" src="./js/videobox.js"></script>
+<script type="text/javascript"> 
+			swfobject.registerObject("myFlashContent", "9.0.0", "expressInstall.swf");
+		</script> 
+		
+		
+
+
+</head>
+
+<body>
+<div id="bigbgimage">
+
+<div class="flashbgpos">
+
+<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="970" height="360" id="myFlashContent"> 
+<param name="movie" value="images/mast.swf" /> 
+<param name="wmode" value="transparent" /> 
+<!--[if !IE]>--> 
+<object type="application/x-shockwave-flash" data="images/mast.swf" width="970" height="360">
+<param name="wmode" value="transparent" />  
+<!--<![endif]--> 
+<a href="./go/getflashplayer/index.html"> 
+<img src="./images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" /> 
+</a> 
+<!--[if !IE]>--> 
+</object> 
+<!--<![endif]--> 
+</object> 
+
+
+</div>
+
+
+
+
+<div id="wrapper">
+
+<!-- +++++++++++++ top +++++++++++++-->
+<div id="top">
+
+<div id="topcommunity">
+<div class="youtube"><a href="./user/haaya101/index.html" target='_new'><img src="images/youtube.png" alt="youtube" width="90" height="41" /></a></div>
+<div class="facebook"><a href="./haayayouthclubpage/index.html" target='_new'><img src="images/facebook.png" alt="facebook" width="47" height="41"  /></a></div>
+</div>
+<div class="clear"></div>
+</div>
+<!-- +++++++++++++ top ends +++++++++++++-->
+<!-- +++++++++++++ mast +++++++++++++-->
+<div idxxx="mast" style="height:50px">
+<div idxxx="logo" style='position:relative;top:-50px'><img src="images/templogo.png" alt="logo" /></div>
+</div>
+<!-- +++++++++++++ mast ends +++++++++++++-->
+
+
+<!-- +++++++++++++ navigation +++++++++++++-->
+<div id="navholder">
+
+<a href="/" class="nav_home">Home</a>
+<a href="about" class="nav_about">About</a>
+<a href="projects" class="nav_projects">Projects</a>
+<a href="news" class="nav_news">News</a>
+<a href="topics" class="nav_topics">Topics</a>
+<a href="events" class="nav_events">Events</a>
+<a href="gallery" class="nav_gallery">Gallery</a>
+<a href="haaya-tv" class="nav_tv">Haaya TV</a>
+<a href="need-advice" class="nav_advice">Need Advice</a>
+</div>
+<!-- +++++++++++++ navigation ends +++++++++++++-->
+
+
+
+<!-- +++++++++++++ maincontentholder +++++++++++++-->
+<div id="maincontenttop">.</div>
+<div id="maincontentholder">
+
+<div class="container_12">
+<!-- 6 grid starts left col-->
+
+
+<div class="grid_7">
+
+
+
+<div class="breadcrumbs"><a href="/">Home</a> / <a href="news">News</a></div>
+<div class="sectionheading">News</div>
+
+<div id="story">
+<div class="story_title">Row Row Row Your Boat... for Charity</div><div class="story_date">29 December 2013</div>
+<p><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">Some brave souls made the intention of rowing 5km in the Thames; well it&rsquo;s just off the Thames in the Surrey Quays Docks, for charity. 1st September 2013 saw the very first &lsquo;Row for Charity&rsquo; challenge took place at the Docks in Southwark.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">Row for Charity, a brand new fundraising initiative, saw over 50 rowers take part in the challenge this year as family and friends cheered them on. Enthusiast rowers and novices from all over London took part in a fun filled day of adrenaline and competition to see who could complete the 5km course at the fastest time. &nbsp;The teams worked extremely hard to prepare for the race of their life! 17 boats raced against each other&rsquo;s time and also competed in fundraising.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="font-family: arial, sans-serif; font-size: 13px;">The pre-race training took place the week before the race where the participants came in for a&nbsp;grueling&nbsp;training session. The competiveness and eagerness was evident during the training session despite the torrential rain and upsetting weather. Everyone could only hope the weather wasn&rsquo;t the same the week after when the actual race would take place. Thankfully this wasn&rsquo;t the case and the sun was shining during the race day.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">To make the event more exciting and fun for the participants, the organisers allowed creative participation from the teams. One team took this to heart by taking on the rowing challenge wearing fake afros and traditional Asian sarongs! Another team shocked the organisers when they did &lsquo;The New Zealand Haka&rsquo;. It was also very uplifting to see a young girl cheer her father off &ndash; she was shouting her voice off &ldquo;Go Team Getaway, Go Team Getaway&rdquo;, they eventually did! The teams were awarded bonus points for creativity and effort put into their race, this was then added to their final scores i.e. race time.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">On average, it takes a good rowing team to complete the distance in around 40 minutes. However, three relatively young men Mostafa Hussain, Wajid Chaudhry and Imran Syed managed to row out their hearts and cross the finishing line in 36 minutes sharp, setting the first record time for Row for Charity. The majority of the rowers managed to make it to the finishing line despite the aches and pains. The younger rowers did particularly well, beating off their older and strong competitors in the race. &nbsp;This showed that rowing is more about technique rather than strength!</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">Row for Charity project hopes to run every year and eager to raise money for various community organisations to make a real difference here in the UK. This year just shy of &pound;8,000 was raised and will be going towards Haaya&rsquo;s New Community Centre, a youth and community organisation which seeks to help young people achieve more in life in west London.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">The entire race was witnessed by friends and family of those who participated encouraging them to go onto the finishing line. Muhibur Rahman, project manager, said &ldquo;Rowing 5km, under the sun, rain and tough winds (at times) isn&rsquo;t easy but this has been an overwhelming experience for the teams; and moreover knowing the monies raised would go to such a fantastic cause motivated everyone to do the extra row.&rdquo;</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">Nazmul Toropdar, chair of Row for Charity, said &ldquo;The challenge would not have been possible without our sponsors and supporters therefore we would like to thank all our supporters who made this event possible.&rdquo; He further added &ldquo;This year&rsquo;s Row For Charity challenge was a huge success, with participants enjoying a great day out, the competition amongst young people was great to see but most importantly raising money for a worthy local cause. &nbsp;Next year&rsquo;s event will be even bigger as we anticipate more people taking part in this great initiative so watch this space!&rdquo;</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">The Awards Ceremony &amp; Dinner was held in the Haaya Youth Centre on Friday 13th September celebrating this year&rsquo;s launch of Row for Charity along with other achievements by Haaya's volunteers.</span><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><br style="color: #222222; font-family: arial, sans-serif; font-size: 13px;" /><span style="color: #222222; font-family: arial, sans-serif; font-size: 13px;">To see all the videos, pictures and more please follow us on Facebook</span></p>
+<p><a href="./HaayaYouthClubPage/index.html">https://www.facebook.com/HaayaYouthClubPage</a></p><div class="story_footer">
+<!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a href="./bookmark.php" class="addthis_button_compact">Share</a>
+</div>
+<script type="text/javascript" src="./js/250/addthis_widget.js#username=mdukmedia"></script>
+<!-- AddThis Button END -->
+
+
+</div>
+<!-- story ends-->
+</div>
+
+<!-- 6 grid ends left col-->
+</div>
+
+
+<!-- 6 grid starts right col-->
+<div class="grid_5">
+
+
+<div class="story_mainimage"><img src="assets/articleimages/1379320364.jpg" alt="Row Row Row Your Boat... for Charity" /></div>
+<div class="story_brief"></div>
+
+
+<!-- 6 grid ends right col-->
+</div>
+
+
+<div class="clear"></div>
+</div>
+<!-- container 12 ends-->
+<div class="clear"></div>
+<!-- main 12 grid ends-->
+
+
+</div>
+<!-- +++++++++++++ maincontentholder ends +++++++++++++-->
+<div id="maincontentbottom">.</div>
+
+
+
+
+<div id="footerholder">
+<div id="smalllogo"><img src="images/smalllogo.gif" alt="small haaya logo" width="169" height="60" /></div>
+
+<div id="smallnav">
+<a href="terms-of-use">Terms of use</a> | 
+<a href="privacy-policy">Privacy policy</a> | 
+<a href="disclaimer">Disclaimer</a> | 
+<a href="supporters">Supporters</a> | 
+<a href="team">The Team</a> |
+<a href="resources">Resources</a> |
+<a href="publications">Publications</a> |
+<a href="contact">Contact Us</a>
+
+<br />
+
+Reg Charity No: 1091121
+<div class="clear"></div>
+<div class="sponsorlogos">
+</div>
+</div>
+
+
+<div class="clear"></div>
+</div>
+<small>Designed &amp; Developed by <a href="./index.html">MDUK Media</a> | This website is Valid XHTML 1.0 Strict</small>
+
+<!-- wrapper ends -->
+</div>
+<!-- bigbg ends -->
+</div>
+
+
+
+
+
+
+
+</body>
+</html>
